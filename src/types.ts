@@ -52,7 +52,7 @@ export interface Tecnica {
   hasCodiceInline: boolean;
 }
 
-export type BoardView = "sezioni" | "tecniche" | "dna" | "craft";
+export type BoardView = "sezioni" | "tecniche" | "dna" | "craft" | "signature";
 export type StageMode = "anteprima" | "codice" | "scheda";
 export type CodeTab = "html" | "css" | "js" | "bundle";
 export type ViewportId = "320" | "430" | "desktop";

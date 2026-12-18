@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="it" data-brand="atelier" data-piece="0">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Coreografia nativa — Signature</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./coreografia.css" />
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var brand = q.get("brand") === "kinetik" ? "kinetik" : "atelier";
+        var motion = q.get("motion");
+        if (motion !== "attivo" && motion !== "ridotto") {
+          motion = matchMedia("(prefers-reduced-motion: reduce)").matches ? "ridotto" : "attivo";
+        }
+        var root = document.documentElement;
+        root.dataset.brand = brand;
+        root.dataset.motion = motion;
+        root.dataset.piece = "0";
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="thread" aria-hidden="true"><span></span></div>
+    <header class="topbar">
+      <p class="mark">
+        <span data-slot="atelier">Atelier Notturno</span>
+        <span data-slot="kinetik">Kinetik Labs</span>
+      </p>
+      <nav class="chapters" aria-label="Capitoli">
+        <button class="chap-btn" type="button" data-target="telaio" aria-current="true">
+          <span data-slot="atelier">Telaio</span>
+          <span data-slot="kinetik">Banco</span>
+        </button>
+        <button class="chap-btn" type="button" data-target="tensione">
+          <span data-slot="atelier">Tensione</span>
+          <span data-slot="kinetik">Latenza</span>
+        </button>
+        <button class="chap-btn" type="button" data-target="pezzi">
+          <span data-slot="atelier">Pezzi</span>
+          <span data-slot="kinetik">Moduli</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <h1>
+            <span data-slot="atelier">La notte si cuce da sola.</span>
+            <span data-slot="kinetik">La linea non perde il passo.</span>
+          </h1>
+          <p class="lead">
+            <span data-slot="atelier">Dal tramonto all'alba il telaio tiene tre pezzi: un mantello, una spilla, una lampada. Il filo d'oro segna solo le cuciture che restano.</span>
+            <span data-slot="kinetik">Sul banco di Via Mecenate tre moduli misurano la soglia, la latenza e il bordo. Il numero resta leggibile quando il carico sale.</span>
+          </p>
+          <p class="where">
+            <span data-slot="atelier">Via della Spiga 14, Milano · si riceve dal tramonto</span>
+            <span data-slot="kinetik">Via Mecenate 8, Torino · banco prove 8–18</span>
+          </p>
+        </div>
+        <figure class="hero-plate rise">
+          <div data-slot="atelier">
+            <svg viewBox="0 0 640 760" role="img" aria-labelledby="loom-title">
+              <title id="loom-title">Telaio con ordito in seta, trama e filo d'oro</title>
+              <rect width="640" height="760" fill="var(--surface)" />
+              <circle cx="508" cy="118" r="54" fill="none" stroke="var(--mark)" stroke-width="1.5" />
+              <circle cx="508" cy="118" r="6" fill="var(--mark)" />
+              <path d="M86 92 H250" fill="none" stroke="var(--ink)" stroke-width="3" />
+              <path d="M86 668 H250" fill="none" stroke="var(--ink)" stroke-width="3" />
+              <g stroke="var(--faint)" stroke-width="1">
+                <path d="M104 92 V668" />
+                <path d="M124 92 V668" />
+                <path d="M144 92 V668" />
+                <path d="M164 92 V668" />
+                <path d="M184 92 V668" />
+                <path d="M204 92 V668" />
+                <path d="M224 92 V668" />
+                <path d="M244 92 V668" />
+              </g>
+              <g stroke="var(--accent)" stroke-width="2">
+                <path d="M96 180 H258" />
+                <path d="M96 210 H258" />
+                <path d="M96 240 H258" />
+                <path d="M96 270 H258" />
+                <path d="M96 300 H258" />
+                <path d="M96 330 H258" />
+                <path d="M96 360 H258" />
+                <path d="M96 390 H258" />
+              </g>
+              <path d="M250 150 C340 210 300 310 392 360 C470 402 430 520 360 600" fill="none" stroke="var(--mark)" stroke-width="2.5" />
+              <ellipse cx="392" cy="360" rx="28" ry="16" fill="none" stroke="var(--mark)" stroke-width="1.5" transform="rotate(-28 392 360)" />
+              <path d="M360 600 l18 28 l-36 0 z" fill="var(--mark)" />
+              <text x="86" y="720" fill="var(--muted)" font-size="18" font-family="Newsreader, Georgia, serif">ordito 18 momme · trama ogni 2 mm</text>
+            </svg>
+          </div>
+          <div data-slot="kinetik">
+            <svg viewBox="0 0 640 760" role="img" aria-labelledby="bench-title">
+              <title id="bench-title">Banco di misura con tracce e nodi di soglia</title>
+              <rect width="640" height="760" fill="var(--surface)" />
+              <rect x="64" y="72" width="512" height="600" fill="none" stroke="var(--ink)" stroke-width="1.5" />
+              <rect x="96" y="112" width="280" height="160" fill="var(--bg)" stroke="var(--line-strong)" />
+              <polyline points="112,230 150,210 190,216 230,168 270,176 310,140 348,150" fill="none" stroke="var(--mark)" stroke-width="2" />
+              <g fill="none" stroke="var(--ink)" stroke-width="1.25">
+                <path d="M96 360 H300" />
+                <path d="M300 360 V470 H160" />
+                <path d="M160 470 V560 H420" />
+                <path d="M420 320 V560" />
+                <path d="M420 320 H520" />
+                <path d="M236 112 V72" />
+              </g>
+              <g fill="var(--mark)">
+                <circle cx="300" cy="360" r="6" />
+                <circle cx="160" cy="470" r="6" />
+                <circle cx="420" cy="560" r="6" />
+                <circle cx="420" cy="320" r="6" />
+                <circle cx="520" cy="320" r="6" />
+              </g>
+              <g fill="none" stroke="var(--faint)" stroke-width="1">
+                <path d="M96 620 H544" />
+                <path d="M96 640 H544" />
+                <path d="M96 660 H420" />
+              </g>
+              <text x="96" y="710" fill="var(--muted)" font-size="18" font-family="Geist, sans-serif">soglia 2,4 V · fronte 8 ns</text>
+            </svg>
+          </div>
+          <figcaption>
+            <span data-slot="atelier">Telaio 3, ordito in seta cruda. Il filo d'oro entra solo in cucitura.</span>
+            <span data-slot="kinetik">Canale A sul banco 2. La traccia è il fronte di soglia, non un disegno.</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="chapter wrap rise" id="telaio" tabindex="-1">
+        <div class="chapter-copy">
+          <h2>
+            <span data-slot="atelier">Il telaio tiene il passo</span>
+            <span data-slot="kinetik">Il banco tiene il passo</span>
+          </h2>
+          <p>
+            <span data-slot="atelier">L'ordito è in seta cruda, 18 momme. La trama entra ogni 2 mm. A luce bassa il velluto non ingrigisce: il bordeaux resta bordeaux.</span>
+            <span data-slot="kinetik">La sonda campiona a 2,4 V. Il fronte dura 8 ns. Quando il carico passa da 20 a 100, la soglia non scivola.</span>
+          </p>
+          <dl class="spec">
+            <div>
+              <dt><span data-slot="atelier">Materia</span><span data-slot="kinetik">Ingresso</span></dt>
+              <dd><span data-slot="atelier">Seta cruda, 18 momme</span><span data-slot="kinetik">2,4 V, fronte 8 ns</span></dd>
+            </div>
+            <div>
+              <dt><span data-slot="atelier">Passo</span><span data-slot="kinetik">Carico</span></dt>
+              <dd><span data-slot="atelier">Trama ogni 2 mm</span><span data-slot="kinetik">Da 20 a 100, senza deriva</span></dd>
+            </div>
+            <div>
+              <dt><span data-slot="atelier">Luce</span><span data-slot="kinetik">Lettura</span></dt>
+              <dd><span data-slot="atelier">Solo dopo il tramonto</span><span data-slot="kinetik">Schermo ottico, cifre tabulari</span></dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="side-figure">
+          <svg viewBox="0 0 520 360" role="img" aria-labelledby="section-fig">
+            <title id="section-fig">Sezione del materiale in lavorazione</title>
+            <rect width="520" height="360" fill="var(--bg-2)" />
+            <g data-slot="atelier">
+              <path d="M40 250 C120 250 120 110 200 110 C280 110 280 250 360 250 C440 250 440 110 500 110" fill="none" stroke="var(--ink)" stroke-width="10" stroke-linecap="square" />
+              <path d="M40 250 C120 250 120 110 200 110 C280 110 280 250 360 250 C440 250 440 110 500 110" fill="none" stroke="var(--mark)" stroke-width="2" stroke-dasharray="6 8" />
+              <path d="M70 80 H150 M70 100 H190 M70 120 H130" stroke="var(--accent)" stroke-width="2" />
+              <text x="40" y="320" fill="var(--muted)" font-size="16" font-family="Newsreader, Georgia, serif">sezione del velluto, pile 1,6 mm</text>
+            </g>
+            <g data-slot="kinetik">
+              <rect x="48" y="48" width="424" height="220" fill="none" stroke="var(--ink)" />
+              <path d="M72 210 H160 V120 H250 V180 H340 V90 H448" fill="none" stroke="var(--mark)" stroke-width="2" />
+              <g fill="var(--ink)">
+                <circle cx="160" cy="210" r="4" />
+                <circle cx="160" cy="120" r="4" />
+                <circle cx="250" cy="120" r="4" />
+                <circle cx="250" cy="180" r="4" />
+                <circle cx="340" cy="180" r="4" />
+                <circle cx="340" cy="90" r="4" />
+              </g>
+              <text x="48" y="320" fill="var(--muted)" font-size="16" font-family="Geist, sans-serif">percorso del segnale, canale A</text>
+            </g>
+          </svg>
+        </figure>
+      </section>
+
+      <section class="chapter wrap rise" id="tensione" tabindex="-1">
+        <h2>
+          <span data-slot="atelier">La tensione di una notte</span>
+          <span data-slot="kinetik">La latenza di un turno</span>
+        </h2>
+        <p class="lead">
+          <span data-slot="atelier">Ogni due ore si segna la tensione del filo. Il picco è alle 2, quando la sala è più fredda e il velluto più fermo.</span>
+          <span data-slot="kinetik">Ogni scatto di carico si segna la latenza. Il picco è a 80: lì il banco lavora, e il numero deve restare onesto.</span>
+        </p>
+        <figure class="chart">
+          <div data-slot="atelier">
+            <svg viewBox="0 0 880 420" role="img" aria-labelledby="chart-a">
+              <title id="chart-a">Tensione del filo dalle 18 alle 4, in grammi</title>
+              <rect width="880" height="420" fill="var(--surface)" />
+              <g stroke="var(--line)" stroke-width="1">
+                <path d="M80 60 H820" />
+                <path d="M80 130 H820" />
+                <path d="M80 200 H820" />
+                <path d="M80 270 H820" />
+                <path d="M80 340 H820" />
+              </g>
+              <polyline points="120,300 240,246 360,168 480,192 600,132 720,204" fill="none" stroke="var(--mark)" stroke-width="2.5" />
+              <g fill="var(--accent)">
+                <circle cx="120" cy="300" r="5" />
+                <circle cx="240" cy="246" r="5" />
+                <circle cx="360" cy="168" r="5" />
+                <circle cx="480" cy="192" r="5" />
+                <circle cx="600" cy="132" r="5" />
+                <circle cx="720" cy="204" r="5" />
+              </g>
+              <g fill="var(--muted)" font-size="14" font-family="Newsreader, Georgia, serif">
+                <text x="104" y="372">18</text>
+                <text x="224" y="372">20</text>
+                <text x="344" y="372">22</text>
+                <text x="464" y="372">24</text>
+                <text x="592" y="372">2</text>
+                <text x="704" y="372">4</text>
+                <text x="40" y="64">32 g</text>
+                <text x="40" y="204">20 g</text>
+                <text x="40" y="344">8 g</text>
+              </g>
+              <text x="80" y="32" fill="var(--ink)" font-size="18" font-family="Instrument Serif, Georgia, serif">Tensione del filo · notte del 12 marzo</text>
+            </svg>
+          </div>
+          <div data-slot="kinetik">
+            <svg viewBox="0 0 880 420" role="img" aria-labelledby="chart-b">
+              <title id="chart-b">Latenza in millisecondi al crescere del carico</title>
+              <rect width="880" height="420" fill="var(--surface)" />
+              <g stroke="var(--line)" stroke-width="1">
+                <path d="M80 60 H820" />
+                <path d="M80 130 H820" />
+                <path d="M80 200 H820" />
+                <path d="M80 270 H820" />
+                <path d="M80 340 H820" />
+              </g>
+              <polyline points="140,286 280,262 420,238 560,126 700,198" fill="none" stroke="var(--mark)" stroke-width="2.5" />
+              <g fill="var(--ink)">
+                <circle cx="140" cy="286" r="5" />
+                <circle cx="280" cy="262" r="5" />
+                <circle cx="420" cy="238" r="5" />
+                <circle cx="560" cy="126" r="5" />
+                <circle cx="700" cy="198" r="5" />
+              </g>
+              <g fill="var(--muted)" font-size="14" font-family="Geist, sans-serif">
+                <text x="124" y="372">20</text>
+                <text x="264" y="372">40</text>
+                <text x="404" y="372">60</text>
+                <text x="544" y="372">80</text>
+                <text x="676" y="372">100</text>
+                <text x="36" y="64">32 ms</text>
+                <text x="36" y="204">18 ms</text>
+                <text x="36" y="344">6 ms</text>
+              </g>
+              <text x="80" y="32" fill="var(--ink)" font-size="18" font-family="Geist, sans-serif">Latenza · turno B, carico 20–100</text>
+            </svg>
+          </div>
+          <figcaption>
+            <span data-slot="atelier">Asse orizzontale: ora. Asse verticale: grammi di tensione sul filo d'oro.</span>
+            <span data-slot="kinetik">Asse orizzontale: carico. Asse verticale: millisecondi di latenza sul canale A.</span>
+          </figcaption>
+        </figure>
+        <blockquote>
+          <p>
+            <span data-slot="atelier">Il colore giusto si vede quando la lampada è bassa, non quando il flash è acceso.</span>
+            <span data-slot="kinetik">Il numero giusto si vede quando il carico è alto, non quando il banco è vuoto.</span>
+          </p>
+          <footer>
+            <span data-slot="atelier">Scheda di tintura, 12 marzo</span>
+            <span data-slot="kinetik">Registro di prova, turno B</span>
+          </footer>
+        </blockquote>
+      </section>
+
+      <section class="studio wrap rise" id="pezzi" tabindex="-1">
+        <h2>
+          <span data-slot="atelier">Tre pezzi, una luce</span>
+          <span data-slot="kinetik">Tre moduli, una soglia</span>
+        </h2>
+        <div class="studio-grid">
+          <div class="plate" id="plate">
+            <div class="piece-panel" data-piece="0">
+              <div data-slot="atelier">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Mantello di velluto, fronte e cucitura oro">
+                  <rect width="640" height="520" fill="var(--bg-2)" />
+                  <path d="M220 70 L300 70 L340 150 L360 430 L180 430 L200 150 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5" />
+                  <path d="M300 70 L420 120 L390 200 L340 150" fill="none" stroke="var(--ink)" stroke-width="1.5" />
+                  <path d="M230 150 H330 M230 190 H330 M236 230 H324" stroke="var(--mark)" stroke-width="1.5" />
+                  <circle cx="280" cy="360" r="16" fill="none" stroke="var(--accent)" stroke-width="2" />
+                  <text x="48" y="490" fill="var(--muted)" font-size="18" font-family="Newsreader, Georgia, serif">mantello · fronte, scala 1:8</text>
+                </svg>
+              </div>
+              <div data-slot="kinetik">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Modulo di soglia, fronte 8 nanosecondi">
+                  <rect width="640" height="520" fill="var(--bg)" />
+                  <rect x="70" y="60" width="500" height="360" fill="var(--surface)" stroke="var(--ink)" />
+                  <rect x="100" y="96" width="300" height="150" fill="var(--bg)" stroke="var(--mark)" />
+                  <polyline points="116,210 160,188 210,196 260,140 320,156 380,120" fill="none" stroke="var(--mark)" stroke-width="2" />
+                  <g fill="var(--ink)" font-size="16" font-family="Geist, sans-serif">
+                    <text x="100" y="290">IN 2,4 V</text>
+                    <text x="100" y="318">FRONTE 8 ns</text>
+                    <text x="100" y="346">CANALE A</text>
+                  </g>
+                  <text x="70" y="470" fill="var(--muted)" font-size="16" font-family="Geist, sans-serif">modulo di soglia · vista fronte</text>
+                </svg>
+              </div>
+            </div>
+            <div class="piece-panel" data-piece="1">
+              <div data-slot="atelier">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Spilla a nodo doppio, ottone e filo d'oro">
+                  <rect width="640" height="520" fill="var(--bg-2)" />
+                  <circle cx="320" cy="230" r="90" fill="none" stroke="var(--ink)" stroke-width="2" />
+                  <path d="M250 230 C280 150 360 150 390 230 C360 310 280 310 250 230 Z" fill="none" stroke="var(--mark)" stroke-width="2.5" />
+                  <path d="M290 200 C320 250 340 180 370 230" fill="none" stroke="var(--accent)" stroke-width="2" />
+                  <path d="M320 320 V400" stroke="var(--ink)" stroke-width="2" />
+                  <text x="48" y="490" fill="var(--muted)" font-size="18" font-family="Newsreader, Georgia, serif">spilla · nodo doppio, 18 g</text>
+                </svg>
+              </div>
+              <div data-slot="kinetik">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Registro di latenza, buffer da 64 campioni">
+                  <rect width="640" height="520" fill="var(--bg)" />
+                  <g fill="none" stroke="var(--ink)">
+                    <rect x="80" y="70" width="480" height="48" />
+                    <rect x="80" y="134" width="480" height="48" />
+                    <rect x="80" y="198" width="480" height="48" />
+                    <rect x="80" y="262" width="480" height="48" />
+                    <rect x="80" y="326" width="480" height="48" />
+                  </g>
+                  <g fill="var(--mark)">
+                    <rect x="96" y="86" width="120" height="16" />
+                    <rect x="96" y="150" width="200" height="16" />
+                    <rect x="96" y="214" width="80" height="16" />
+                    <rect x="96" y="278" width="260" height="16" />
+                    <rect x="96" y="342" width="160" height="16" />
+                  </g>
+                  <text x="80" y="430" fill="var(--muted)" font-size="16" font-family="Geist, sans-serif">64 campioni · marca 1 µs</text>
+                </svg>
+              </div>
+            </div>
+            <div class="piece-panel" data-piece="2">
+              <div data-slot="atelier">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Lampada a olio in vetro soffiato, 22 centimetri">
+                  <rect width="640" height="520" fill="var(--bg-2)" />
+                  <path d="M300 80 H340 V140 H380 C400 200 390 280 360 320 H280 C250 280 240 200 260 140 H300 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5" />
+                  <path d="M310 150 H330 V210" stroke="var(--mark)" stroke-width="2" />
+                  <ellipse cx="320" cy="360" rx="70" ry="16" fill="none" stroke="var(--accent)" />
+                  <path d="M250 360 H390 V410 H250 Z" fill="none" stroke="var(--ink)" />
+                  <text x="48" y="490" fill="var(--muted)" font-size="18" font-family="Newsreader, Georgia, serif">lampada · vetro soffiato, 22 cm</text>
+                </svg>
+              </div>
+              <div data-slot="kinetik">
+                <svg viewBox="0 0 640 520" role="img" aria-label="Sonda di bordo, punta 0,6 millimetri">
+                  <rect width="640" height="520" fill="var(--bg)" />
+                  <path d="M80 250 H360 L420 220 L470 250 L420 280 H360" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5" />
+                  <path d="M470 250 H560" stroke="var(--mark)" stroke-width="2" />
+                  <circle cx="560" cy="250" r="8" fill="var(--mark)" />
+                  <g fill="var(--muted)" font-size="16" font-family="Geist, sans-serif">
+                    <text x="80" y="340">PUNTA 0,6 mm</text>
+                    <text x="80" y="368">CAVO 1,2 m</text>
+                    <text x="80" y="396">SCHERMO ARDESIA</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="studio-copy">
+            <h3 id="piece-title" tabindex="-1">
+              <span data-piece="0" data-slot="atelier">Mantello di velluto</span>
+              <span data-piece="0" data-slot="kinetik">Modulo di soglia</span>
+              <span data-piece="1" data-slot="atelier">Spilla a nodo</span>
+              <span data-piece="1" data-slot="kinetik">Registro di latenza</span>
+              <span data-piece="2" data-slot="atelier">Lampada a olio</span>
+              <span data-piece="2" data-slot="kinetik">Sonda di bordo</span>
+            </h3>
+            <p>
+              <span data-piece="0" data-slot="atelier">Fodera in lana, cucitura a due fili d'oro. Il bordo non si arriccia quando la sala si raffredda.</span>
+              <span data-piece="0" data-slot="kinetik">Tiene la soglia a 2,4 V. Il fronte da 8 ns non si allunga quando gli altri canali lavorano.</span>
+              <span data-piece="1" data-slot="atelier">Ottone spazzolato e nodo doppio. Pesa 18 grammi e chiude il mantello senza forare il velluto.</span>
+              <span data-piece="1" data-slot="kinetik">64 campioni con marca da 1 microsecondo. Si legge il picco a carico 80 senza perdere il turno.</span>
+              <span data-piece="2" data-slot="atelier">Vetro soffiato, stoppino regolabile, 22 cm. È la luce con cui si giudica il colore, non una lampada da tavolo.</span>
+              <span data-piece="2" data-slot="kinetik">Punta da 0,6 mm, cavo 1,2 m, schermo in ardesia. Arriva sul bordo del telaio senza aggiungere rumore.</span>
+            </p>
+            <dl class="spec">
+              <div data-piece="0">
+                <dt><span data-slot="atelier">Misure</span><span data-slot="kinetik">Misure</span></dt>
+                <dd><span data-slot="atelier">1,18 m · 1,4 kg</span><span data-slot="kinetik">148 × 90 mm</span></dd>
+              </div>
+              <div data-piece="1">
+                <dt><span data-slot="atelier">Peso</span><span data-slot="kinetik">Buffer</span></dt>
+                <dd><span data-slot="atelier">18 g, ottone e oro</span><span data-slot="kinetik">64 campioni · 1 µs</span></dd>
+              </div>
+              <div data-piece="2">
+                <dt><span data-slot="atelier">Altezza</span><span data-slot="kinetik">Punta</span></dt>
+                <dd><span data-slot="atelier">22 cm, vetro soffiato</span><span data-slot="kinetik">0,6 mm · cavo 1,2 m</span></dd>
+              </div>
+            </dl>
+            <div class="piece-nav" role="tablist" aria-label="Pezzi in vista">
+              <button type="button" role="tab" data-index="0" aria-selected="true" aria-controls="plate">
+                <span data-slot="atelier">Mantello</span>
+                <span data-slot="kinetik">Soglia</span>
+              </button>
+              <button type="button" role="tab" data-index="1" aria-selected="false" aria-controls="plate" tabindex="-1">
+                <span data-slot="atelier">Spilla</span>
+                <span data-slot="kinetik">Registro</span>
+              </button>
+              <button type="button" role="tab" data-index="2" aria-selected="false" aria-controls="plate" tabindex="-1">
+                <span data-slot="atelier">Lampada</span>
+                <span data-slot="kinetik">Sonda</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon wrap">
+      <p>
+        <span data-slot="atelier">Atelier Notturno · Via della Spiga 14, Milano · tessitura dopo il tramonto</span>
+        <span data-slot="kinetik">Kinetik Labs · Via Mecenate 8, Torino · banco prove dalle 8 alle 18</span>
+      </p>
+    </footer>
+    <script type="module" src="./coreografia.js"></script>
+  </body>
+</html>

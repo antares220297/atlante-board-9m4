@@ -52,5 +52,13 @@ export default defineConfig({
     outDir: "dist",
     emptyOutDir: true,
     assetsInlineLimit: 0,
+    rollupOptions: {
+      input: {
+        main: resolve("index.html"),
+        coreografia: resolve("signature/coreografia.html"),
+        regia: resolve("signature/regia.html"),
+        superficie: resolve("signature/superficie.html"),
+      },
+    },
   },
 });
