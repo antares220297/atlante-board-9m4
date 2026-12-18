@@ -1,0 +1,11 @@
+.quote__grid { display: grid; gap: calc(var(--space) * 1.5); align-items: start; }
+.quote__factors { list-style: none; counter-reset: f; padding: 0; margin: var(--space) 0 0; display: grid; gap: .9rem; }
+.quote__factors li { counter-increment: f; display: grid; grid-template-columns: 2rem 1fr; gap: 0 .75rem; }
+.quote__factors li::before { content: counter(f); grid-row: span 2; width: 2rem; height: 2rem; border-radius: 50%;
+  display: grid; place-items: center; background: var(--surface); border: var(--border-w) solid var(--border); font-weight: 700; }
+.quote__factors span { color: var(--muted); }
+.quote__box { display: grid; gap: .75rem; box-shadow: var(--shadow); }
+.quote__from { margin: 0; font-size: 1.15rem; }
+.quote__from strong { font-variant-numeric: tabular-nums; }
+.quote__steps { margin: 0 0 .25rem; padding-left: 1.1rem; display: grid; gap: .3rem; color: var(--muted); }
+@media (min-width: 56rem) { .quote__grid { grid-template-columns: 1.2fr 1fr; } }

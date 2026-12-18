@@ -1,0 +1,13 @@
+.faq-groups__grid { display: grid; gap: calc(var(--space) * 1.5); }
+.faq-groups__grid > * { min-width: 0; } /* le pillole scorrono dentro la riga, senza allargare la pagina */
+.faq-groups__nav { list-style: none; margin: var(--space) 0 0; padding: 0 0 .25rem; display: flex; gap: .5rem; overflow-x: auto; }
+.faq-groups__nav a { display: inline-flex; align-items: center; min-height: 40px; padding: .3rem .9rem; white-space: nowrap;
+  border: var(--border-w) solid var(--border); border-radius: 999px; color: var(--ink); text-decoration: none; background: var(--surface); }
+.faq-group { scroll-margin-top: 5.5rem; }
+.faq-group + .faq-group { margin-top: calc(var(--space) * 1.5); }
+.faq-group h3 { font-size: 1.15rem; }
+@media (min-width: 56rem) {
+  .faq-groups__grid { grid-template-columns: 1fr 2fr; }
+  .faq-groups__side { position: sticky; top: 5.5rem; align-self: start; }
+  .faq-groups__nav { flex-direction: column; overflow: visible; }
+}

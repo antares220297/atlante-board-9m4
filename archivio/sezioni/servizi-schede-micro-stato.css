@@ -1,0 +1,11 @@
+.svc-cards__grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space); }
+.svc-card { display: grid; gap: .6rem; align-content: start;
+  transition: border-color var(--dur-hover) var(--ease-standard); }
+.svc-card h3, .svc-card p { margin: 0; }
+.svc-card > p { color: var(--muted); }
+.svc-card__state { display: flex; justify-content: space-between; padding-top: .5rem; border-top: var(--border-w) solid var(--border); }
+.svc-card__state strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.svc-card__btn { width: 100%; margin-top: .25rem; }
+.svc-card:has([aria-pressed="true"]) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.svc-card__btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+@media (min-width: 48rem) { .svc-cards__grid { grid-template-columns: repeat(3, 1fr); } }

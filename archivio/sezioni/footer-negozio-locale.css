@@ -1,0 +1,19 @@
+.ft-local { --bg: #1d1f1e; --surface: #262927; --ink: #f4f1ea; --muted: #c9c4b8; --line: #3a3d3b; --accent: #e8b04b; --on-accent: #1d1f1e;
+  background: var(--bg); color: var(--ink); padding-block: calc(var(--space) * 2) var(--space); margin-top: var(--section-y); }
+.ft-local a { color: var(--ink); }
+.ft-local__grid { display: grid; gap: calc(var(--space) * 1.5); }
+.ft-local__name { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 0 0 .4rem; }
+.ft-local h2 { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-family: var(--font-body); }
+.ft-local address { font-style: normal; line-height: 1.7; }
+.ft-local__hours { margin: 0; display: grid; gap: .3rem; }
+.ft-local__hours div { display: flex; justify-content: space-between; gap: 1rem; max-width: 18rem; }
+.ft-local__hours dd { margin: 0; font-variant-numeric: tabular-nums; }
+.ft-local__hours .is-today { font-weight: 700; }
+.ft-local__hours span { font-size: .7rem; padding: .05rem .4rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); }
+.ft-local__actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .5rem; }
+.ft-local .btn-ghost { border-color: var(--border); }
+.ft-local__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin-top: calc(var(--space) * 1.5);
+  padding-top: var(--space); border-top: var(--border-w) solid var(--border); font-size: .85rem; color: var(--muted); }
+.ft-local__legal p { margin: 0; }
+.ft-local__legal a { color: var(--muted); }
+@media (min-width: 48rem) { .ft-local__grid { grid-template-columns: 1.2fr 1fr 1fr; } }

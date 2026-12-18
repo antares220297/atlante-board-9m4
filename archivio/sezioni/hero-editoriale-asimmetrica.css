@@ -1,0 +1,14 @@
+.hero-ed__grid { display: grid; gap: var(--space); }
+.hero-ed__title { font-size: var(--step-1); letter-spacing: -0.02em; margin: 0; }
+.hero-ed__side { display: grid; gap: var(--space); align-content: end; }
+.hero-ed__cta { display: flex; flex-wrap: wrap; gap: .75rem; }
+.hero-ed__media { margin: calc(var(--space) * 1.5) 0 0; }
+.hero-ed__media .ph { aspect-ratio: 16 / 9; }
+.hero-ed__media figcaption { font-size: .85rem; color: var(--muted); margin-top: .5rem; }
+@media (min-width: 56rem) {
+  .hero-ed__grid { grid-template-columns: repeat(12, 1fr); column-gap: var(--space); }
+  .hero-ed__eye { grid-column: 1 / -1; }
+  .hero-ed__title { grid-column: 1 / 8; }
+  .hero-ed__side { grid-column: 9 / 13; padding-top: 1.5rem; }
+  .hero-ed__media { grid-column: 2 / 13; } /* l'immagine parte spostata: asimmetria */
+}

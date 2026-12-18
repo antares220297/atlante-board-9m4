@@ -1,0 +1,15 @@
+.faq__wrap { max-width: 46rem; }
+.faq-search__label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.faq-search__input { width: 100%; min-height: 48px; padding: .6rem .9rem; font: inherit; color: var(--ink);
+  background: var(--surface); border: var(--border-w) solid var(--border); border-radius: var(--radius-sm); }
+.faq-search__count { min-height: 1.4em; font-size: .85rem; color: var(--muted); margin: .4rem 0 .6rem; }
+.faq-list { border-top: var(--border-w) solid var(--border); }
+.faq-item { border-bottom: var(--border-w) solid var(--border); }
+.faq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  min-height: 48px; padding: .8rem 0; font-weight: 600; cursor: pointer; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; flex: none; width: 1.6rem; height: 1.6rem; display: grid; place-items: center;
+  border-radius: 50%; border: var(--border-w) solid var(--border); transition: transform var(--dur-ui) var(--ease-enter); }
+.faq-item[open] summary::after { content: "−"; }
+.faq-answer { padding: 0 0 1rem; color: var(--muted); max-width: 65ch; }
+.faq-answer p { margin: 0; }

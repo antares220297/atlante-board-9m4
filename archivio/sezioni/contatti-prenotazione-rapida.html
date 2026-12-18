@@ -1,0 +1,41 @@
+<section class="booking section" aria-labelledby="booking-title">
+  <div class="wrap booking__wrap">
+    <h2 id="booking-title" data-slot="headline">Prenota in 3 passaggi</h2>
+    <form class="booking__form">
+      <fieldset class="booking__step">
+        <legend>1 · Servizio</legend>
+        <div class="chips">
+          <label><input type="radio" name="servizio" value="Pulizia viso"><span>Pulizia viso · 60 min</span></label>
+          <label><input type="radio" name="servizio" value="Massaggio"><span>Massaggio · 50 min</span></label>
+          <label><input type="radio" name="servizio" value="Consulenza"><span>Consulenza · 30 min</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="booking__step">
+        <legend>2 · Giorno</legend>
+        <div class="days">
+          <label><input type="radio" name="giorno" value="ven 18 dic"><span><small>Ven</small>18</span></label>
+          <label><input type="radio" name="giorno" value="sab 19 dic"><span><small>Sab</small>19</span></label>
+          <label><input type="radio" name="giorno" value="lun 21 dic"><span><small>Lun</small>21</span></label>
+          <label><input type="radio" name="giorno" value="mar 22 dic"><span><small>Mar</small>22</span></label>
+          <label><input type="radio" name="giorno" value="mer 23 dic"><span><small>Mer</small>23</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="booking__step">
+        <legend>3 · Ora</legend>
+        <div class="chips slots">
+          <label><input type="radio" name="ora" value="10:00"><span>10:00</span></label>
+          <label><input type="radio" name="ora" value="11:30"><span>11:30</span></label>
+          <label><input type="radio" name="ora" value="15:30"><span>15:30</span></label>
+          <label><input type="radio" name="ora" value="17:00" disabled><span>17:00</span></label>
+        </div>
+      </fieldset>
+      <p class="booking__summary" role="status" aria-live="polite">Scegli servizio, giorno e ora.</p>
+      <div class="booking__who">
+        <div class="field"><label for="b-nome">Nome</label><input id="b-nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="b-tel">Telefono</label><input id="b-tel" name="telefono" type="tel" autocomplete="tel" required></div>
+      </div>
+      <button class="btn btn-primary booking__submit" type="submit" data-slot="cta">Conferma la prenotazione</button>
+      <p class="booking__note" data-slot="note">Puoi disdire gratuitamente fino a 24 ore prima.</p>
+    </form>
+  </div>
+</section>

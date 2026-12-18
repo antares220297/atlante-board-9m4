@@ -1,0 +1,13 @@
+.contact-split__grid { display: grid; gap: calc(var(--space) * 1.5); align-items: start; }
+.contact-split__direct { display: grid; gap: var(--space); }
+.contact-split__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.contact-split__direct address { font-style: normal; line-height: 1.6; }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: .5rem 0; border-bottom: var(--border-w) solid var(--border); font-weight: 400; }
+.hours td { text-align: right; font-variant-numeric: tabular-nums; }
+.hours tr.is-today th, .hours tr.is-today td { font-weight: 700; }
+.hours__today { font-size: .72rem; margin-left: .35rem; padding: .05rem .45rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); }
+.contact-split__map { justify-self: start; }
+.contact-split__form { display: grid; gap: var(--space); }
+@media (max-width: 30rem) { .contact-split__actions .btn { flex: 1 1 100%; } }
+@media (min-width: 56rem) { .contact-split__grid { grid-template-columns: 1fr 1fr; } }
