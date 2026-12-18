@@ -1,0 +1,144 @@
+body { padding: 0 22px 80px; }
+
+.hero,
+.seq-pin,
+.facts {
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+.hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8vh 0;
+}
+
+.mark {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(3.2rem, 8.4vw, 7.4rem);
+  max-width: 14ch;
+}
+
+.line { display: block; overflow: hidden; }
+.line-inner { display: block; }
+
+html.is-intro .hero .line-inner { transform: translateY(110%); }
+
+.lead,
+.where {
+  max-width: 42ch;
+  margin: 18px 0 0;
+}
+.where { color: var(--muted); }
+
+.seq-pin {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.seq h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4.6vw, 3.6rem);
+  max-width: 18ch;
+}
+
+.planes {
+  position: relative;
+  width: min(860px, 100%);
+  height: min(68vh, 620px);
+  min-height: 420px;
+  margin-top: 18px;
+  overflow: clip;
+}
+
+.plane { position: absolute; }
+
+.plane-back {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 16vw, 9rem);
+  line-height: 0.8;
+  letter-spacing: var(--track-display);
+  color: var(--mark);
+  opacity: 0.2;
+  overflow: hidden;
+}
+
+.plane-mid {
+  left: 4%;
+  top: 6%;
+  width: min(58%, 440px);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.plane-mid svg { display: block; width: 100%; height: auto; }
+
+.plane-front {
+  right: 4%;
+  bottom: 6%;
+  width: min(48%, 300px);
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 16px 16px 8px;
+}
+.spec-name {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  letter-spacing: var(--track-display);
+  line-height: 1;
+}
+html[data-brand="kinetik"] .spec-name { font-weight: 500; }
+.plane-front dl { margin: 0; }
+.plane-front div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.plane-front dt { color: var(--muted); font-size: 0.92rem; }
+.plane-front dd { margin: 0; font-size: 0.95rem; }
+
+.facts { padding-top: 12vh; }
+.facts h2 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  max-width: 16ch;
+}
+.fact-row {
+  display: grid;
+  margin: 0;
+  border-top: 1px solid var(--line);
+}
+.fact-row div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.fact-row dt {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: var(--track-display);
+  line-height: 1;
+}
+html[data-brand="kinetik"] .fact-row dt { font-weight: 500; }
+.fact-row dd { margin: 6px 0 0; color: var(--muted); max-width: 28ch; }
+
+@media (min-width: 800px) {
+  .fact-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fact-row div { padding-right: 24px; }
+  .fact-row div + div { border-left: 1px solid var(--line); padding-left: 24px; }
+}

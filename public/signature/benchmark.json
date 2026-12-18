@@ -1,0 +1,81 @@
+{
+  "pending": false,
+  "measuredAt": "18 dicembre 2026",
+  "cpuThrottle": 4,
+  "browser": "Chromium headless",
+  "method": "npm run build, anteprima di produzione, Emulation.setCPUThrottlingRate 4, scroll o trascinamento di circa 3 secondi. Frame scartati: i primi 8. Drop: intervallo oltre 24 ms. Peso: gzip dei file JS e CSS scaricati dalla pagina.",
+  "boardOverflow": {
+    "w1440": 0,
+    "w430": 0
+  },
+  "prototypes": [
+    {
+      "id": "coreografia",
+      "nome": "Coreografia nativa",
+      "stack": "CSS Scroll-Driven + View Transitions",
+      "fps1440": {
+        "avg": 54.1,
+        "min": 15,
+        "drops": 9
+      },
+      "fps430": {
+        "avg": 57.6,
+        "min": 12,
+        "drops": 2
+      },
+      "jsGzip": 1534,
+      "cssGzip": 2926,
+      "errors": 0,
+      "overflow430": 0,
+      "overflow1440": 0,
+      "reducedMotion": true
+    },
+    {
+      "id": "regia",
+      "nome": "Regia cinetica",
+      "stack": "GSAP ScrollTrigger + Lenis",
+      "fps1440": {
+        "avg": 59.6,
+        "min": 29.9,
+        "drops": 1
+      },
+      "fps430": {
+        "avg": 60,
+        "min": 59.5,
+        "drops": 0
+      },
+      "jsGzip": 52966,
+      "cssGzip": 2406,
+      "errors": 0,
+      "overflow430": 0,
+      "overflow1440": 0,
+      "reducedMotion": true
+    },
+    {
+      "id": "superficie",
+      "nome": "Superficie viva",
+      "stack": "Shader WebGL + molla",
+      "fps1440": {
+        "avg": 58.8,
+        "min": 30,
+        "drops": 2
+      },
+      "fps430": {
+        "avg": 60,
+        "min": 59.5,
+        "drops": 0
+      },
+      "jsGzip": 3621,
+      "cssGzip": 2038,
+      "errors": 0,
+      "overflow430": 0,
+      "overflow1440": 0,
+      "reducedMotion": true
+    }
+  ],
+  "verdict": {
+    "id": "coreografia",
+    "titolo": "Standard consigliato: Coreografia nativa",
+    "testo": "A 1440 px con CPU 4× sta a 54,1 fps medi (minimo 15, 9 frame oltre 24 ms) e a 430 px a 57,6 fps medi, con 1,5 KB di JS e 2,9 KB di CSS. I frame lenti coincidono col morph, non con una caduta continua. La regia cinetica è più stabile a 1440 px (59,6 fps medi, 1 frame oltre 24 ms) ma pesa 51,7 KB di JS: va tenuta per una pagina vetrina con pin, non come base del catalogo. La superficie viva aggiunge 3,5 KB di JS e a 430 px tiene 60 fps medi; a 1440 px scende a un minimo di 30 fps perché il campo non si ferma. È un hero, non un sistema di pagina."
+  }
+}

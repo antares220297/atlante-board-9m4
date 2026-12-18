@@ -5,6 +5,7 @@ import "@fontsource/jetbrains-mono/latin-400.css";
 import "@fontsource/instrument-serif/latin-400.css";
 import "./styles.css";
 import { highlight, escapeHtml, richText, type CodeLang } from "./highlight";
+import { noteSignature } from "./signature";
 import { buildSrcdoc } from "./stage";
 import {
   CATEGORIE_SEZIONE,
@@ -295,7 +296,7 @@ function setTheme(next: BoardTheme): void {
 
 function readHash(): void {
   const name = location.hash.replace(/^#/, "");
-  state.view = name === "tecniche" || name === "dna" || name === "craft" ? name : "sezioni";
+  state.view = name === "tecniche" || name === "dna" || name === "craft" || name === "signature" ? name : "sezioni";
 }
 
 function syncChrome(): void {
@@ -311,6 +312,7 @@ function syncChrome(): void {
   if (state.view === "craft") craftLink.setAttribute("aria-current", "page");
   else craftLink.removeAttribute("aria-current");
   if (state.view !== "sezioni" && drawerDialog.open) drawerDialog.close();
+  noteSignature(state.view === "signature");
   requestAnimationFrame(positionPills);
 }
 

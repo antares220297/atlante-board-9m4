@@ -1,0 +1,105 @@
+/* Token di brand. L'animazione non legge questi nomi: legge solo le variabili. */
+
+html[data-brand="atelier"] {
+  color-scheme: dark;
+  --bg: #1a120f;
+  --bg-2: #120d0b;
+  --surface: #2a1c15;
+  --ink: #f6efe6;
+  --muted: #e4d3c0;
+  --faint: #cbb89f;
+  --mark: #e6b15a;
+  --accent: #8f2436;
+  --accent-ink: #f8f1e8;
+  --line: rgba(246, 239, 230, 0.16);
+  --line-strong: rgba(230, 177, 90, 0.72);
+  --font-display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-body: "Newsreader", Georgia, serif;
+  --track-display: -0.03em;
+  --track-body: 0.004em;
+  --field-a: #1a120f;
+  --field-b: #8f2436;
+  --field-c: #e6b15a;
+  --shadow: 0 18px 40px rgba(12, 6, 3, 0.38);
+  --radius: 2px;
+}
+
+html[data-brand="kinetik"] {
+  color-scheme: light;
+  --bg: #f4f6f8;
+  --bg-2: #e7edf2;
+  --surface: #ffffff;
+  --ink: #16202b;
+  --muted: #3c4b5e;
+  --faint: #5c6b7c;
+  --mark: #0d4ad4;
+  --accent: #0d4ad4;
+  --accent-ink: #ffffff;
+  --line: #d5dee8;
+  --line-strong: #0d4ad4;
+  --font-display: "Geist", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Geist", "Avenir Next", "Segoe UI", sans-serif;
+  --track-display: -0.045em;
+  --track-body: -0.011em;
+  --field-a: #f4f6f8;
+  --field-b: #5d6d80;
+  --field-c: #0d4ad4;
+  --shadow: 0 14px 32px rgba(22, 32, 43, 0.1);
+  --radius: 2px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html,
+body { max-width: 100%; }
+
+html { background: var(--bg); color: var(--ink); }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  letter-spacing: var(--track-body);
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg,
+video,
+canvas { max-width: 100%; }
+
+button,
+input { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 3px;
+}
+
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+* { scrollbar-width: thin; scrollbar-color: var(--faint) transparent; }
+
+html[data-brand="atelier"] [data-slot="kinetik"],
+html[data-brand="kinetik"] [data-slot="atelier"] { display: none; }
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: var(--track-display);
+  text-wrap: balance;
+  line-height: 0.96;
+}
+
+html[data-brand="kinetik"] h1,
+html[data-brand="kinetik"] h2,
+html[data-brand="kinetik"] h3 { font-weight: 500; }

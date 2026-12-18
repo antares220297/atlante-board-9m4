@@ -1,7 +1,7 @@
 import tseslint from "typescript-eslint";
 
 export default tseslint.config(
-  { ignores: ["dist/**", "archivio/**", "public/**", "node_modules/**"] },
+  { ignores: ["dist/**", "archivio/**", "public/**", "node_modules/**", "signature/**", "scripts/**"] },
   ...tseslint.configs.recommended,
   {
     rules: {

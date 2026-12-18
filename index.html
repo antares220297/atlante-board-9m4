@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#0A0A0C" />
-    <meta name="description" content="Board privata di Atlante UI/UX. Anteprime delle sezioni, tecniche e Style DNA." />
+    <meta name="description" content="Board privata di Atlante UI/UX. Anteprime delle sezioni, tecniche, Style DNA e prototipi Signature." />
     <title>Atlante — Board UI/UX</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
@@ -26,6 +26,7 @@
           <a href="#sezioni" data-view="sezioni">Sezioni</a>
           <a href="#tecniche" data-view="tecniche">Tecniche</a>
           <a href="#dna" data-view="dna">Style DNA</a>
+          <a href="#signature" data-view="signature">Signature</a>
         </nav>
         <div class="top-gap"></div>
         <a class="craft-link" id="craft-link" href="#craft">Craft applicato</a>
@@ -169,6 +170,85 @@
               <h2>Style DNA</h2>
               <p class="dna-lead">Quattro sistemi misurati sull'archivio. I rapporti sono quelli verificati WCAG 2.1 AA.</p>
               <div class="dna-grid" id="dna-grid"></div>
+            </div>
+          </section>
+
+          <section id="view-signature" class="view" data-view-panel="signature" hidden>
+            <div class="sig-head">
+              <div class="stage-id">
+                <h2>Signature</h2>
+                <p id="sig-meta">Tre prototipi. Stesso codice di animazione, due brand opposti.</p>
+              </div>
+            </div>
+            <div class="shelf sig-shelf" id="sig-shelf" role="radiogroup" aria-label="Prototipo Signature">
+              <span class="pill" aria-hidden="true"></span>
+              <button type="button" role="radio" data-proto="coreografia" aria-checked="true">
+                <span class="dna-name">Coreografia nativa</span>
+                <span class="ratio">CSS scroll + transizioni</span>
+              </button>
+              <button type="button" role="radio" data-proto="regia" aria-checked="false" tabindex="-1">
+                <span class="dna-name">Regia cinetica</span>
+                <span class="ratio">GSAP + Lenis</span>
+              </button>
+              <button type="button" role="radio" data-proto="superficie" aria-checked="false" tabindex="-1">
+                <span class="dna-name">Superficie viva</span>
+                <span class="ratio">Shader + molla</span>
+              </button>
+            </div>
+            <div class="toolbar">
+              <div class="tool-row">
+                <div class="seg" id="sig-brand" role="radiogroup" aria-label="Brand dell'anteprima">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="radio" data-brand="atelier" aria-checked="true" title="Atelier Notturno">Brand A</button>
+                  <button type="button" role="radio" data-brand="kinetik" aria-checked="false" tabindex="-1" title="Kinetik Labs">Brand B</button>
+                </div>
+                <div class="seg" id="sig-vp" role="radiogroup" aria-label="Larghezza dell'anteprima">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="radio" data-vp="430" aria-checked="false">430 px</button>
+                  <button type="button" role="radio" data-vp="desktop" aria-checked="true">Desktop</button>
+                </div>
+                <div class="seg" id="sig-motion" role="radiogroup" aria-label="Movimento dell'anteprima">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="radio" data-motion="attivo" aria-checked="true">Attivo</button>
+                  <button type="button" role="radio" data-motion="ridotto" aria-checked="false" tabindex="-1">Ridotto</button>
+                </div>
+                <div class="seg" id="sig-mode" role="tablist" aria-label="Vista dello stage Signature">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="tab" data-mode="anteprima" aria-selected="true" aria-controls="sig-preview">Anteprima</button>
+                  <button type="button" role="tab" data-mode="codice" aria-selected="false" tabindex="-1" aria-controls="sig-codice">Codice &amp; Benchmark</button>
+                </div>
+              </div>
+            </div>
+            <div class="sig-scroll">
+              <div id="sig-preview">
+                <div class="frame-wrap">
+                  <p class="readout" id="sig-readout">—</p>
+                  <div class="frame sig-frame" id="sig-frame" data-vp="desktop">
+                    <iframe id="sig-iframe" title="Anteprima Signature: Coreografia nativa, Atelier Notturno"></iframe>
+                  </div>
+                </div>
+              </div>
+              <div id="sig-codice" hidden>
+                <div class="code-bar">
+                  <div class="seg" id="sig-code-tabs" role="tablist" aria-label="Sorgente del prototipo">
+                    <span class="pill" aria-hidden="true"></span>
+                    <button type="button" role="tab" data-code="html" aria-selected="true">HTML</button>
+                    <button type="button" role="tab" data-code="css" aria-selected="false" tabindex="-1">CSS</button>
+                    <button type="button" role="tab" data-code="js" aria-selected="false" tabindex="-1">JS</button>
+                    <button type="button" role="tab" data-code="token" aria-selected="false" tabindex="-1">Token</button>
+                  </div>
+                  <button id="sig-copy" class="press ghost" type="button">Copia</button>
+                </div>
+                <div class="code-view">
+                  <pre><code id="sig-code"></code></pre>
+                </div>
+              </div>
+              <section class="bench" aria-labelledby="bench-title">
+                <h3 id="bench-title">Benchmark misurati</h3>
+                <p id="sig-verdict"></p>
+                <p id="sig-method" class="bench-method"></p>
+                <div id="sig-bench-table"></div>
+              </section>
             </div>
           </section>
 

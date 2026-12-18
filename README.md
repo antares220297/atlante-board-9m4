@@ -16,6 +16,10 @@ npm run preview
 
 La base è `./`, quindi l'anteprima locale e GitHub Pages usano gli stessi percorsi relativi.
 
+## Signature
+
+`#signature` affianca le viste esistenti. Tre prototipi isolati — Coreografia nativa, Regia cinetica, Superficie viva — cambiano brand solo con i token CSS e i `data-slot`. I numeri della tabella «Benchmark misurati» stanno in `public/signature/benchmark.json`.
+
 ## Pagine
 
 Il workflow `.github/workflows/pages.yml` pubblica `dist/` su GitHub Pages quando un commit arriva su `main`. Questa board non va pubblicata a mano da un branch di lavoro.

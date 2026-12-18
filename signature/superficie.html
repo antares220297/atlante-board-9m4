@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="it" data-brand="atelier" data-tone="0">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Superficie viva — Signature</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./superficie.css" />
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var brand = q.get("brand") === "kinetik" ? "kinetik" : "atelier";
+        var motion = q.get("motion");
+        if (motion !== "attivo" && motion !== "ridotto") {
+          motion = matchMedia("(prefers-reduced-motion: reduce)").matches ? "ridotto" : "attivo";
+        }
+        var root = document.documentElement;
+        root.dataset.brand = brand;
+        root.dataset.motion = motion;
+        root.dataset.tone = "0";
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="stage" id="stage">
+      <canvas id="field" class="field" aria-hidden="true"></canvas>
+      <article class="sheet" id="sheet">
+        <h1>
+          <span data-slot="atelier">Atelier Notturno</span>
+          <span data-slot="kinetik">Kinetik Labs</span>
+        </h1>
+        <p class="tone" id="tone-label">
+          <span data-tone="0" data-slot="atelier">Seta cruda, 18 momme, tinta in botte.</span>
+          <span data-tone="0" data-slot="kinetik">Impulso di soglia, 2,4 V, fronte 8 ns.</span>
+          <span data-tone="1" data-slot="atelier">Filo d'oro a due capi, solo sulla cucitura.</span>
+          <span data-tone="1" data-slot="kinetik">Telaio in alluminio anodizzato, finitura ardesia.</span>
+          <span data-tone="2" data-slot="atelier">Bagno sei ore: il bordeaux non arretra alla luce.</span>
+          <span data-tone="2" data-slot="kinetik">Area utile 148 × 90 mm, sul banco 2.</span>
+          <span data-tone="3" data-slot="atelier">Fondale fumo, per leggere il velluto senza flash.</span>
+          <span data-tone="3" data-slot="kinetik">Bianco ottico calibrato, per leggere le cifre.</span>
+        </p>
+        <dl>
+          <div>
+            <dt><span data-slot="atelier">Mano</span><span data-slot="kinetik">Canale</span></dt>
+            <dd>
+              <span data-tone="0" data-slot="atelier">Morbida, tiene la piega</span>
+              <span data-tone="0" data-slot="kinetik">A, ingresso diretto</span>
+              <span data-tone="1" data-slot="atelier">Rigida, due capi</span>
+              <span data-tone="1" data-slot="kinetik">Schermo, non il segnale</span>
+              <span data-tone="2" data-slot="atelier">Piena, dopo il bagno</span>
+              <span data-tone="2" data-slot="kinetik">Campo misurato, non stimato</span>
+              <span data-tone="3" data-slot="atelier">Opaca, assorbe il riflesso</span>
+              <span data-tone="3" data-slot="kinetik">Fondo di lettura</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span data-slot="atelier">Uso</span><span data-slot="kinetik">Prova</span></dt>
+            <dd>
+              <span data-tone="0" data-slot="atelier">Ordito del mantello</span>
+              <span data-tone="0" data-slot="kinetik">Soglia a carico 60</span>
+              <span data-tone="1" data-slot="atelier">Cucitura visibile</span>
+              <span data-tone="1" data-slot="kinetik">Deriva termica del telaio</span>
+              <span data-tone="2" data-slot="atelier">Colore di notte</span>
+              <span data-tone="2" data-slot="kinetik">Ingombro reale del modulo</span>
+              <span data-tone="3" data-slot="atelier">Confronto del colore</span>
+              <span data-tone="3" data-slot="kinetik">Contrasto delle cifre</span>
+            </dd>
+          </div>
+        </dl>
+        <p class="hint">Trascina la scheda. Al rilascio torna sul tono scelto, anche a metà strada.</p>
+      </article>
+    </div>
+    <div class="dock" id="dock" role="radiogroup" aria-label="Tono del campo">
+      <button type="button" role="radio" data-index="0" aria-checked="true">
+        <span data-slot="atelier">Seta</span>
+        <span data-slot="kinetik">Impulso</span>
+      </button>
+      <button type="button" role="radio" data-index="1" aria-checked="false" tabindex="-1">
+        <span data-slot="atelier">Oro</span>
+        <span data-slot="kinetik">Ardesia</span>
+      </button>
+      <button type="button" role="radio" data-index="2" aria-checked="false" tabindex="-1">
+        <span data-slot="atelier">Bordeaux</span>
+        <span data-slot="kinetik">Campo</span>
+      </button>
+      <button type="button" role="radio" data-index="3" aria-checked="false" tabindex="-1">
+        <span data-slot="atelier">Fumo</span>
+        <span data-slot="kinetik">Ottico</span>
+      </button>
+    </div>
+    <script type="module" src="./superficie.js"></script>
+  </body>
+</html>

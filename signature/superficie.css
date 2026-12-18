@@ -1,0 +1,103 @@
+html,
+body { height: 100%; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: clip;
+}
+
+.field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.sheet {
+  position: absolute;
+  z-index: 1;
+  left: 16px;
+  top: 16px;
+  width: min(380px, calc(100% - 32px));
+  padding: 18px 18px 14px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  touch-action: none;
+  cursor: grab;
+}
+.sheet:active { cursor: grabbing; }
+
+.sheet h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.3rem);
+}
+
+.tone {
+  margin: 10px 0 0;
+  max-width: 32ch;
+}
+
+.sheet dl { margin: 12px 0 0; }
+.sheet dl div {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 8px;
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+}
+.sheet dt { color: var(--muted); }
+.sheet dd { margin: 0; }
+
+.hint {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  max-width: 36ch;
+}
+
+html[data-tone="0"] [data-tone]:not([data-tone="0"]),
+html[data-tone="1"] [data-tone]:not([data-tone="1"]),
+html[data-tone="2"] [data-tone]:not([data-tone="2"]),
+html[data-tone="3"] [data-tone]:not([data-tone="3"]) { display: none; }
+
+.dock {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding: 10px;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+.dock button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  min-height: 44px;
+  min-width: 0;
+  padding: 0 6px;
+  border-radius: var(--radius);
+}
+.dock button span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dock button[aria-checked="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}

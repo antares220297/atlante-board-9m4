@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="it" data-brand="atelier">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Regia cinetica — Signature</title>
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./regia.css" />
+    <script>
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var brand = q.get("brand") === "kinetik" ? "kinetik" : "atelier";
+        var motion = q.get("motion");
+        if (motion !== "attivo" && motion !== "ridotto") {
+          motion = matchMedia("(prefers-reduced-motion: reduce)").matches ? "ridotto" : "attivo";
+        }
+        var root = document.documentElement;
+        root.dataset.brand = brand;
+        root.dataset.motion = motion;
+        if (motion === "attivo") root.classList.add("is-intro");
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="hero">
+      <p class="mark">
+        <span data-slot="atelier">Atelier Notturno</span>
+        <span data-slot="kinetik">Kinetik Labs</span>
+      </p>
+      <h1>
+        <span class="line"><span class="line-inner"><span data-slot="atelier">Taglio netto.</span><span data-slot="kinetik">Soglia netta.</span></span></span>
+        <span class="line"><span class="line-inner"><span data-slot="atelier">Il velluto tiene</span><span data-slot="kinetik">La misura tiene</span></span></span>
+        <span class="line"><span class="line-inner"><span data-slot="atelier">la luce bassa.</span><span data-slot="kinetik">il carico alto.</span></span></span>
+      </h1>
+      <p class="lead">
+        <span data-slot="atelier">Cappotto 01 esce dal telaio 3. Tre piani — parola, cartamodello, scheda — restano allineati mentre si scorre.</span>
+        <span data-slot="kinetik">Modulo 01 esce dal banco 2. Tre piani — parola, schema, scheda — restano allineati mentre si scorre.</span>
+      </p>
+    </header>
+
+    <section class="seq">
+      <div class="seq-pin">
+        <h2>
+          <span class="line"><span class="line-inner"><span data-slot="atelier">Tre piani, un solo capo.</span><span data-slot="kinetik">Tre piani, un solo modulo.</span></span></span>
+        </h2>
+        <div class="planes">
+          <p class="plane plane-back" aria-hidden="true">
+            <span data-slot="atelier">Notte</span>
+            <span data-slot="kinetik">Linea</span>
+          </p>
+          <div class="plane plane-mid">
+            <div data-slot="atelier">
+              <svg viewBox="0 0 520 640" role="img" aria-label="Cartamodello del cappotto, fronte e manica">
+                <rect width="520" height="640" fill="var(--surface)" />
+                <path d="M150 70 L250 70 L290 160 L310 520 L120 520 L140 160 Z" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5" />
+                <path d="M250 78 L390 150 L340 250 L290 160" fill="none" stroke="var(--ink)" stroke-width="1.5" />
+                <path d="M160 200 H280 M168 240 H272 M176 280 H264" stroke="var(--mark)" stroke-width="1.4" stroke-dasharray="5 6" />
+                <path d="M150 70 L110 40 M310 520 L360 560" stroke="var(--faint)" stroke-width="1" />
+                <text x="36" y="600" fill="var(--muted)" font-size="18" font-family="Newsreader, Georgia, serif">cartamodello · fronte, cucitura oro</text>
+              </svg>
+            </div>
+            <div data-slot="kinetik">
+              <svg viewBox="0 0 520 640" role="img" aria-label="Schema del modulo, schermo e morsetti">
+                <rect width="520" height="640" fill="var(--surface)" />
+                <rect x="48" y="48" width="424" height="500" fill="var(--bg)" stroke="var(--ink)" />
+                <rect x="78" y="84" width="250" height="140" fill="var(--surface)" stroke="var(--mark)" />
+                <polyline points="94,190 130,160 170,172 210,120 250,138 300,100" fill="none" stroke="var(--mark)" stroke-width="2" />
+                <g stroke="var(--ink)" fill="none">
+                  <rect x="78" y="260" width="120" height="36" />
+                  <rect x="214" y="260" width="120" height="36" />
+                  <rect x="350" y="260" width="80" height="36" />
+                  <path d="M138 296 V360 H390 V296" />
+                </g>
+                <g fill="var(--mark)">
+                  <circle cx="138" cy="360" r="5" />
+                  <circle cx="390" cy="360" r="5" />
+                </g>
+                <text x="78" y="430" fill="var(--ink)" font-size="16" font-family="Geist, sans-serif">IN A · IN B · OUT</text>
+                <text x="48" y="590" fill="var(--muted)" font-size="16" font-family="Geist, sans-serif">schema · modulo 01, scala 1:1</text>
+              </svg>
+            </div>
+          </div>
+          <aside class="plane plane-front">
+            <p class="spec-name">
+              <span data-slot="atelier">Cappotto 01</span>
+              <span data-slot="kinetik">Modulo 01</span>
+            </p>
+            <dl>
+              <div>
+                <dt><span data-slot="atelier">Peso</span><span data-slot="kinetik">Soglia</span></dt>
+                <dd><span data-slot="atelier">420 g/m</span><span data-slot="kinetik">2,4 V</span></dd>
+              </div>
+              <div>
+                <dt><span data-slot="atelier">Pile</span><span data-slot="kinetik">Latenza</span></dt>
+                <dd><span data-slot="atelier">1,6 mm</span><span data-slot="kinetik">14 ms a carico 60</span></dd>
+              </div>
+              <div>
+                <dt><span data-slot="atelier">Cucitura</span><span data-slot="kinetik">Deriva</span></dt>
+                <dd><span data-slot="atelier">Oro, 2 fili</span><span data-slot="kinetik">0,4% sul turno</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts">
+      <h2>
+        <span data-slot="atelier">Quello che resta sul tavolo</span>
+        <span data-slot="kinetik">Quello che resta sul banco</span>
+      </h2>
+      <dl class="fact-row">
+        <div>
+          <dt><span data-slot="atelier">420 g</span><span data-slot="kinetik">14 ms</span></dt>
+          <dd><span data-slot="atelier">velluto al metro, telaio 3</span><span data-slot="kinetik">latenza a carico 60, canale A</span></dd>
+        </div>
+        <div>
+          <dt><span data-slot="atelier">2 fili</span><span data-slot="kinetik">0,4%</span></dt>
+          <dd><span data-slot="atelier">d'oro, solo in cucitura</span><span data-slot="kinetik">deriva misurata sul turno B</span></dd>
+        </div>
+        <div>
+          <dt><span data-slot="atelier">22 cm</span><span data-slot="kinetik">1,2 m</span></dt>
+          <dd><span data-slot="atelier">lampada con cui si legge il colore</span><span data-slot="kinetik">cavo della sonda di bordo</span></dd>
+        </div>
+      </dl>
+      <p class="where">
+        <span data-slot="atelier">Via della Spiga 14, Milano. Il capo si ritira dopo il tramonto.</span>
+        <span data-slot="kinetik">Via Mecenate 8, Torino. Il modulo si ritira a fine turno.</span>
+      </p>
+    </section>
+    <script type="module" src="./regia.js"></script>
+  </body>
+</html>
