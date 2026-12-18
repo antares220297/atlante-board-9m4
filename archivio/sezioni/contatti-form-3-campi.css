@@ -1,0 +1,12 @@
+.contact-min__wrap { max-width: 34rem; }
+.contact-min__form { display: grid; gap: var(--space); margin-top: var(--space); }
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 600; }
+.field input, .field textarea, .field select { width: 100%; min-height: 48px; padding: .65rem .85rem; font: inherit; color: var(--ink);
+  background: var(--surface); border: var(--border-w) solid var(--border); border-radius: var(--radius-sm); }
+.field textarea { resize: vertical; field-sizing: content; min-height: 7rem; }
+.field__help { margin: 0; font-size: .85rem; color: var(--muted); }
+.field__error { margin: 0; font-size: .85rem; font-weight: 600; color: #b42318; }
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: #b42318; box-shadow: inset 0 0 0 1px #b42318; }
+.contact-min__done { margin-top: var(--space); border-color: var(--accent); }
+.contact-min__done p { margin: 0; }

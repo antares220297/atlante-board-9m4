@@ -1,0 +1,29 @@
+<section class="contact-split section" aria-labelledby="contact-split-title">
+  <div class="wrap">
+    <div class="section-head"><h2 id="contact-split-title" data-slot="headline">Vieni a trovarci o scrivici</h2></div>
+    <div class="contact-split__grid">
+      <div class="contact-split__direct">
+        <div class="contact-split__actions">
+          <a class="btn btn-primary" href="tel:+390600000000" data-slot="cta">Chiama 06 0000 0000</a>
+          <a class="btn btn-ghost" href="https://wa.me/390600000000" data-slot="cta_secondary">Scrivi su WhatsApp</a>
+        </div>
+        <address data-slot="address">Via dei Genovesi 12, 00153 Roma<br><a href="https://maps.example.com/?q=Via+dei+Genovesi+12+Roma">Apri le indicazioni</a></address>
+        <table class="hours">
+          <caption class="visually-hidden">Orari di apertura</caption>
+          <tbody>
+            <tr><th scope="row">Lunedì – Venerdì</th><td>9:30 – 19:30</td></tr>
+            <tr class="is-today"><th scope="row">Sabato <span class="hours__today">Oggi</span></th><td>9:30 – 18:00</td></tr>
+            <tr><th scope="row">Domenica</th><td>Chiuso</td></tr>
+          </tbody>
+        </table>
+        <button class="btn btn-ghost contact-split__map" type="button" data-map="https://maps.example.com/embed">Mostra la mappa</button>
+      </div>
+      <form class="card contact-split__form">
+        <div class="field"><label for="s-nome">Nome</label><input id="s-nome" name="nome" autocomplete="name"></div>
+        <div class="field"><label for="s-contatto">Email o telefono</label><input id="s-contatto" name="contatto"></div>
+        <div class="field"><label for="s-msg">Messaggio</label><textarea id="s-msg" name="messaggio" rows="3"></textarea></div>
+        <button class="btn btn-primary" type="submit">Invia il messaggio</button>
+      </form>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+<section class="contact-min section" aria-labelledby="contact-min-title">
+  <div class="wrap contact-min__wrap">
+    <h2 id="contact-min-title" data-slot="headline">Raccontaci cosa ti serve</h2>
+    <p class="lead" data-slot="subhead">Ti rispondiamo entro 1 giorno lavorativo.</p>
+    <form class="contact-min__form" novalidate>
+      <div class="field">
+        <label for="c-nome">Nome</label>
+        <input id="c-nome" name="nome" type="text" autocomplete="name" required>
+        <p class="field__error" id="c-nome-err" hidden>Scrivi il tuo nome.</p>
+      </div>
+      <div class="field">
+        <label for="c-contatto">Email o telefono</label>
+        <input id="c-contatto" name="contatto" type="text" autocomplete="email" required aria-describedby="c-contatto-help c-contatto-err">
+        <p class="field__help" id="c-contatto-help">Ti ricontattiamo solo per questa richiesta.</p>
+        <p class="field__error" id="c-contatto-err" hidden>Inserisci un'email o un numero di telefono.</p>
+      </div>
+      <div class="field">
+        <label for="c-msg">Messaggio</label>
+        <textarea id="c-msg" name="messaggio" rows="4" required></textarea>
+        <p class="field__error" id="c-msg-err" hidden>Scrivi due righe sulla tua richiesta.</p>
+      </div>
+      <button class="btn btn-primary" type="submit" data-slot="cta">Invia la richiesta</button>
+    </form>
+    <div class="contact-min__done card" role="status" tabindex="-1" hidden>
+      <p><strong>Richiesta inviata.</strong> Ti rispondiamo entro 1 giorno lavorativo all'indirizzo indicato.</p>
+    </div>
+  </div>
+</section>

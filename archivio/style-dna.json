@@ -1,0 +1,186 @@
+[
+  {
+    "id": "editoriale",
+    "nome": "Editoriale",
+    "descrizione": "Tipografia con grazie nei titoli, molto respiro, angoli contenuti e nessuna ombra decorativa. Mette al centro storia, fotografie e testi.",
+    "settoriIdeali": [
+      "Studi professionali (architettura, legali, consulenza)",
+      "Brand artigianali ed esoterici",
+      "Ristoranti d'autore e ospitalità",
+      "Portfolio creativi"
+    ],
+    "motionDefault": "morbido",
+    "tokens": {
+      "--bg": "#faf7f2",
+      "--surface": "#ffffff",
+      "--surface-alt": "#f2ece2",
+      "--ink": "#1a1816",
+      "--muted": "#59524a",
+      "--accent": "#7a2e1d",
+      "--accent-ink": "#ffffff",
+      "--border": "#dcd3c6",
+      "--border-w": "1px",
+      "--radius": "6px",
+      "--radius-sm": "4px",
+      "--shadow": "none",
+      "--font-display": "Georgia, \"Iowan Old Style\", \"Times New Roman\", serif",
+      "--font-body": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+      "--dur-press": "110ms",
+      "--dur-hover": "170ms",
+      "--dur-ui": "280ms",
+      "--dur-large": "440ms",
+      "--ease-enter": "cubic-bezier(.2, .7, .1, 1)"
+    },
+    "contrastiWcag": {
+      "minimo": 6.55,
+      "conformeAA": true,
+      "coppie": {
+        "ink_su_bg": 16.57,
+        "ink_su_surface": 17.7,
+        "ink_su_surface_alt": 15.07,
+        "muted_su_bg": 7.2,
+        "muted_su_surface": 7.69,
+        "muted_su_surface_alt": 6.55,
+        "accent_ink_su_accent": 9.39
+      }
+    }
+  },
+  {
+    "id": "neobrutalismo",
+    "nome": "Neobrutalismo",
+    "descrizione": "Bordi neri netti da 2 px, ombre dure senza sfocatura, colori piatti ad alto contrasto e micro-spostamento tattile al clic.",
+    "settoriIdeali": [
+      "Brand giovani e streetwear",
+      "Eventi, festival e corsi indipendenti",
+      "Agenzie creative e studi digitali",
+      "Landing di lancio ad alta energia"
+    ],
+    "motionDefault": "snappy",
+    "tokens": {
+      "--bg": "#fff8e7",
+      "--surface": "#ffffff",
+      "--surface-alt": "#e3f2fd",
+      "--ink": "#111111",
+      "--muted": "#3a3a3a",
+      "--accent": "#ffd400",
+      "--accent-ink": "#111111",
+      "--border": "#111111",
+      "--border-w": "2px",
+      "--radius": "4px",
+      "--radius-sm": "4px",
+      "--shadow": "4px 4px 0 #111111",
+      "--font-display": "\"Arial Black\", \"Helvetica Neue\", ui-sans-serif, system-ui, sans-serif",
+      "--font-body": "\"Helvetica Neue\", Arial, ui-sans-serif, system-ui, sans-serif",
+      "--dur-press": "75ms",
+      "--dur-hover": "120ms",
+      "--dur-ui": "180ms",
+      "--dur-large": "280ms",
+      "--ease-enter": "cubic-bezier(.16, 1, .3, 1)"
+    },
+    "contrastiWcag": {
+      "minimo": 9.96,
+      "conformeAA": true,
+      "coppie": {
+        "ink_su_bg": 17.83,
+        "ink_su_surface": 18.88,
+        "ink_su_surface_alt": 16.53,
+        "muted_su_bg": 10.74,
+        "muted_su_surface": 11.37,
+        "muted_su_surface_alt": 9.96,
+        "accent_ink_su_accent": 13.19
+      }
+    }
+  },
+  {
+    "id": "minimal-tech",
+    "nome": "Minimal Tech",
+    "descrizione": "Sans-serif neutro, griglie rigorose, raggio medio, ombre sottili e un solo colore d'accento calibrato. Chiarezza immediata per prodotti e servizi.",
+    "settoriIdeali": [
+      "SaaS e software B2B",
+      "PMI locali e servizi tecnici",
+      "E-commerce ordinati",
+      "Cliniche, studi medici e consulenze"
+    ],
+    "motionDefault": "snappy",
+    "tokens": {
+      "--bg": "#f6f7f9",
+      "--surface": "#ffffff",
+      "--surface-alt": "#ebeff4",
+      "--ink": "#0f172a",
+      "--muted": "#475569",
+      "--accent": "#1d4ed8",
+      "--accent-ink": "#ffffff",
+      "--border": "#d6dde7",
+      "--border-w": "1px",
+      "--radius": "12px",
+      "--radius-sm": "8px",
+      "--shadow": "0 1px 2px rgb(15 23 42 / .05), 0 8px 24px rgb(15 23 42 / .06)",
+      "--font-display": "Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "--font-body": "Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+      "--dur-press": "90ms",
+      "--dur-hover": "150ms",
+      "--dur-ui": "230ms",
+      "--dur-large": "360ms",
+      "--ease-enter": "cubic-bezier(.2, .7, .1, 1)"
+    },
+    "contrastiWcag": {
+      "minimo": 6.56,
+      "conformeAA": true,
+      "coppie": {
+        "ink_su_bg": 16.65,
+        "ink_su_surface": 17.85,
+        "ink_su_surface_alt": 15.46,
+        "muted_su_bg": 7.07,
+        "muted_su_surface": 7.58,
+        "muted_su_surface_alt": 6.56,
+        "accent_ink_su_accent": 6.7
+      }
+    }
+  },
+  {
+    "id": "liquid-glass",
+    "nome": "Liquid Glass",
+    "descrizione": "Superfici satinate semitrasparenti con sfocatura ottica su header e pannelli, angoli morbidi e luce radente, mantenendo contrasto pieno sul testo.",
+    "settoriIdeali": [
+      "App mobile e consumer tech",
+      "Benessere moderno e audio/media",
+      "Prodotti hardware e accessori",
+      "Landing di presentazione prodotto"
+    ],
+    "motionDefault": "morbido",
+    "tokens": {
+      "--bg": "#e9f0f8",
+      "--surface": "rgba(255, 255, 255, 0.86)",
+      "--surface-alt": "rgba(232, 240, 252, 0.88)",
+      "--ink": "#0c192c",
+      "--muted": "#3a4f6b",
+      "--accent": "#0b5cab",
+      "--accent-ink": "#ffffff",
+      "--border": "rgba(12, 25, 44, 0.16)",
+      "--border-w": "1px",
+      "--radius": "22px",
+      "--radius-sm": "14px",
+      "--shadow": "0 8px 30px rgb(12 25 44 / .08), inset 0 1px 0 rgb(255 255 255 / .78)",
+      "--font-display": "-apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"Segoe UI\", sans-serif",
+      "--font-body": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", sans-serif",
+      "--dur-press": "110ms",
+      "--dur-hover": "180ms",
+      "--dur-ui": "300ms",
+      "--dur-large": "460ms",
+      "--ease-enter": "cubic-bezier(.22, 1, .36, 1)"
+    },
+    "contrastiWcag": {
+      "minimo": 6.7,
+      "conformeAA": true,
+      "coppie": {
+        "ink_su_bg": 15.35,
+        "ink_su_surface": 17.31,
+        "ink_su_surface_alt": 15.37,
+        "muted_su_bg": 7.28,
+        "muted_su_surface": 8.21,
+        "muted_su_surface_alt": 7.29,
+        "accent_ink_su_accent": 6.7
+      }
+    }
+  }
+]

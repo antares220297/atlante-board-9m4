@@ -1,0 +1,23 @@
+.hd { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 92%, transparent); border-bottom: var(--border-w) solid var(--border); }
+.hd__bar { display: flex; align-items: center; gap: .75rem; min-height: 60px; }
+.hd__logo { font-weight: 700; color: var(--ink); text-decoration: none; margin-right: auto; }
+.hd__nav ul, .hd__drawer ul { list-style: none; margin: 0; padding: 0; }
+.hd__nav { display: none; }
+.hd__nav ul { display: flex; gap: 1.25rem; }
+.hd a { color: var(--ink); text-decoration: none; }
+.hd__cta { min-height: 40px; padding: .45rem .9rem; }
+.hd__toggle { width: 44px; height: 44px; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; }
+.hd__toggle span, .hd__toggle span::before, .hd__toggle span::after { display: block; width: 22px; height: 2px; background: var(--ink); position: relative;
+  transition: transform var(--dur-ui) var(--ease-standard), opacity var(--dur-hover) var(--ease-standard); }
+.hd__toggle span::before, .hd__toggle span::after { content: ""; position: absolute; left: 0; }
+.hd__toggle span::before { top: -7px; } .hd__toggle span::after { top: 7px; }
+.hd__toggle[aria-expanded="true"] span { background: transparent; }
+.hd__toggle[aria-expanded="true"] span::before { transform: translateY(7px) rotate(45deg); }
+.hd__toggle[aria-expanded="true"] span::after { transform: translateY(-7px) rotate(-45deg); }
+.hd__drawer { display: grid; gap: .5rem; padding: var(--space); border-top: var(--border-w) solid var(--border); background: var(--bg);
+  transform-origin: top; animation: drawer-in var(--dur-ui) var(--ease-enter); }
+.hd__drawer[hidden] { display: none; }
+.hd__drawer li a { display: flex; align-items: center; min-height: 48px; font-size: 1.1rem; border-bottom: var(--border-w) solid var(--border); }
+@keyframes drawer-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hd__drawer { animation: none; } }
+@media (min-width: 56rem) { .hd__nav { display: block; margin-right: 1rem; } .hd__toggle, .hd__drawer { display: none !important; } }

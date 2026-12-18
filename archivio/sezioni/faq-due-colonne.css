@@ -1,0 +1,6 @@
+.faq-two__grid { display: grid; gap: calc(var(--space) * 1.5); }
+.faq-two__list { margin: 0; display: grid; gap: calc(var(--space) * 1.4) calc(var(--space) * 2); }
+.faq-two__list dt { font-weight: 700; margin-bottom: .3rem; }
+.faq-two__list dd { margin: 0; color: var(--muted); line-height: 1.65; max-width: 50ch; }
+@media (min-width: 40rem) { .faq-two__list { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 64rem) { .faq-two__grid { grid-template-columns: 1fr 2fr; } }

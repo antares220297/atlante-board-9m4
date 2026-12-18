@@ -1,0 +1,16 @@
+.hero-sl__grid { display: grid; gap: calc(var(--space) * 1.5); align-items: center; }
+.hero-sl__copy { display: grid; gap: var(--space); justify-items: start; }
+.hero-sl__copy h1 { font-size: var(--step-1); letter-spacing: -0.02em; }
+.hero-sl__trust { margin: 0; color: var(--muted); display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; }
+.hero-sl__open { font-size: .85rem; padding: .15rem .6rem; border-radius: 999px; border: var(--border-w) solid var(--border); color: var(--ink); }
+.hero-sl__open::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%;
+  background: var(--accent); margin-right: .4rem; }
+.hero-sl__cta { display: flex; flex-wrap: wrap; gap: .75rem; width: 100%; }
+.hero-sl__media { aspect-ratio: 4 / 3; }
+@media (max-width: 47.99rem) {
+  .hero-sl__media { order: -1; aspect-ratio: 3 / 2; }   /* foto in alto ma bassa */
+  .hero-sl__cta .btn { flex: 1 1 100%; }
+}
+@media (min-width: 48rem) {
+  .hero-sl__grid { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,12 @@
+.reviews__list { list-style: none; padding: 0; margin: 0 0 var(--space); display: grid; gap: var(--space); }
+.reviews__item { display: grid; gap: .6rem; align-content: start; }
+.reviews__item blockquote { margin: 0; }
+.reviews__item footer { font-size: .85rem; color: var(--muted); }
+.reviews__stars { margin: 0; color: var(--accent); letter-spacing: .1em; }
+.reviews__src { white-space: nowrap; }
+@media (min-width: 48rem) { .reviews__list { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 47.99rem) {
+  .reviews__list { grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto;
+    scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+  .reviews__item { scroll-snap-align: start; }
+}

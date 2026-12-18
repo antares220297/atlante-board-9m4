@@ -1,0 +1,15 @@
+.compare__table { width: 100%; border-collapse: collapse; background: var(--surface); border: var(--border-w) solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.compare__table th, .compare__table td { text-align: left; padding: .85rem var(--space); border-bottom: var(--border-w) solid var(--border); vertical-align: top; }
+.compare__table thead th { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.compare__table td:last-child, .compare__table th:last-child { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.compare__table tr.is-featured { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.compare__tag { display: inline-block; margin-left: .4rem; font-size: .72rem; padding: .1rem .5rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); }
+.compare__cta { margin-top: var(--space); }
+@media (max-width: 39.99rem) {
+  .compare__table, .compare__table tbody, .compare__table tr, .compare__table th, .compare__table td { display: block; }
+  .compare__table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .compare__table tr { padding: .5rem 0; border-bottom: var(--border-w) solid var(--border); }
+  .compare__table th, .compare__table td { border: 0; padding: .3rem var(--space); text-align: left; }
+  .compare__table td::before { content: attr(data-label) ": "; color: var(--muted); font-weight: 400; }
+  .compare__table td:last-child { text-align: left; }
+}

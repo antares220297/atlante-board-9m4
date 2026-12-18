@@ -1,0 +1,12 @@
+.hd-min { border-bottom: var(--border-w) solid var(--border); }
+.hd-min__bar { display: flex; justify-content: space-between; align-items: center; min-height: 56px; }
+.hd-min a { color: var(--ink); text-decoration: none; }
+.hd-min__logo { font-weight: 700; }
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr;
+  padding-bottom: env(safe-area-inset-bottom); background: color-mix(in srgb, var(--surface) 94%, transparent);
+  border-top: var(--border-w) solid var(--border); }
+.tabbar a { display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 56px; padding: .35rem .25rem;
+  font-size: .72rem; color: var(--ink); text-decoration: none; }
+.tabbar__main { color: var(--accent); font-weight: 700; }
+body:has(.tabbar) { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+@media (min-width: 48rem) { .tabbar { display: none; } body:has(.tabbar) { padding-bottom: 0; } }

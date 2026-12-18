@@ -1,0 +1,14 @@
+.ft-cta { padding-block: var(--section-y) var(--space); background: var(--bg); }
+.ft-cta__box { display: grid; justify-items: center; text-align: center; gap: var(--space);
+  padding: calc(var(--space) * 2) var(--space); border-radius: var(--radius);
+  background: var(--surface); border: var(--border-w) solid var(--border); }
+.ft-cta__box h2 { font-size: var(--step-1); letter-spacing: -0.02em; margin: 0; }
+.ft-cta__box p { margin: 0; color: var(--muted); }
+.ft-cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; width: 100%; }
+.ft-cta__links { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space); margin-top: calc(var(--space) * 1.5); }
+.ft-cta__name { font-weight: 700; margin: 0; }
+.ft-cta__links ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+.ft-cta a { color: var(--ink); }
+.ft-cta__links a { display: inline-flex; align-items: center; min-height: 36px; text-decoration: none; }
+.ft-cta__legal { font-size: .85rem; color: var(--muted); margin: var(--space) 0 0; }
+@media (max-width: 30rem) { .ft-cta__actions .btn { flex: 1 1 100%; } }

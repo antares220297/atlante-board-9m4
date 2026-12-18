@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="it" data-board="scuro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#0A0A0C" />
+    <meta name="description" content="Board privata di Atlante UI/UX. Anteprime delle sezioni, tecniche e Style DNA." />
+    <title>Atlante — Board UI/UX</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <script>
+      try {
+        var tema = localStorage.getItem("atlante-board-tema");
+        if (tema === "chiaro" || tema === "scuro") document.documentElement.dataset.board = tema;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#stage-title">Vai all'anteprima</a>
+    <div class="app">
+      <header class="top">
+        <h1 class="brand"><a href="#sezioni">Atlante</a></h1>
+        <nav class="seg" id="nav" aria-label="Viste della board">
+          <span class="pill" aria-hidden="true"></span>
+          <a href="#sezioni" data-view="sezioni">Sezioni</a>
+          <a href="#tecniche" data-view="tecniche">Tecniche</a>
+          <a href="#dna" data-view="dna">Style DNA</a>
+        </nav>
+        <div class="top-gap"></div>
+        <a class="craft-link" id="craft-link" href="#craft">Craft applicato</a>
+        <button id="btn-search" class="press ghost" type="button" aria-haspopup="dialog" aria-controls="search-dialog">
+          <svg class="ico" viewBox="0 0 16 16" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+            <path d="M10.2 10.2 L13.2 13.2" fill="none" stroke="currentColor" stroke-width="1.4"></path>
+          </svg>
+          <span>Cerca</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <button id="btn-theme" class="press ghost" type="button" aria-label="Tema scuro. Passa al chiaro.">
+          <svg class="ico ico-moon" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M9.2 2.2a5.2 5.2 0 1 0 4.6 7.4 4.2 4.2 0 0 1-4.6-7.4z" fill="none" stroke="currentColor" stroke-width="1.4"></path>
+          </svg>
+          <svg class="ico ico-sun" viewBox="0 0 16 16" aria-hidden="true">
+            <circle cx="8" cy="8" r="2.4" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+            <path d="M8 1.8v1.6M8 12.6v1.6M1.8 8h1.6M12.6 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" fill="none" stroke="currentColor" stroke-width="1.4"></path>
+          </svg>
+          <span id="theme-label">Scuro</span>
+        </button>
+      </header>
+
+      <div class="workspace" id="workspace" data-view="sezioni">
+        <aside class="rail" id="rail">
+          <div class="rail-head">
+            <div>
+              <h2>Varianti</h2>
+              <p class="rail-count" id="rail-count">24 varianti</p>
+            </div>
+            <button id="btn-hide-rail" class="press text-btn" type="button">Nascondi</button>
+          </div>
+          <label class="search-field">
+            <span class="vh">Cerca una variante</span>
+            <input id="rail-search" type="search" placeholder="Cerca una variante" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+          </label>
+          <div class="seg seg-wrap" id="cat-filters" role="radiogroup" aria-label="Categoria della sezione">
+            <span class="pill" aria-hidden="true"></span>
+          </div>
+          <p id="rail-empty" class="empty" hidden>Nessuna variante con questo testo.</p>
+          <ul id="section-list" class="menu" role="listbox" aria-label="Varianti di sezione"></ul>
+        </aside>
+
+        <div class="work" id="work">
+          <section id="view-sezioni" class="view" data-view-panel="sezioni">
+            <div class="stage-head">
+              <div class="stage-id">
+                <h2 id="stage-title">Sezioni di pagina</h2>
+                <p id="stage-meta"></p>
+              </div>
+              <button id="btn-varianti" class="press ghost" type="button" aria-expanded="false" aria-controls="drawer-dialog">Varianti</button>
+            </div>
+            <div class="toolbar">
+              <div class="shelf" id="dna-shelf" role="radiogroup" aria-label="Style DNA dell'anteprima">
+                <span class="pill" aria-hidden="true"></span>
+              </div>
+              <div class="tool-row">
+                <div class="seg" id="vp-seg" role="radiogroup" aria-label="Larghezza dell'anteprima">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="radio" data-vp="320" aria-checked="false" title="320 px">320 px</button>
+                  <button type="button" role="radio" data-vp="430" aria-checked="false" title="430 px, iPhone 14 Pro Max">430 px</button>
+                  <button type="button" role="radio" data-vp="desktop" aria-checked="true" title="Larghezza piena dello stage">Desktop</button>
+                </div>
+                <div class="seg" id="motion-seg" role="radiogroup" aria-label="Movimento dell'anteprima">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="radio" data-motion="snappy" aria-checked="false">Snappy</button>
+                  <button type="button" role="radio" data-motion="morbido" aria-checked="true">Morbido</button>
+                  <button type="button" role="radio" data-motion="fermo" aria-checked="false">Fermo</button>
+                </div>
+                <div class="seg" id="mode-tabs" role="tablist" aria-label="Vista dello stage">
+                  <span class="pill" aria-hidden="true"></span>
+                  <button type="button" role="tab" id="tab-anteprima" data-mode="anteprima" aria-selected="true" aria-controls="panel-anteprima">Anteprima</button>
+                  <button type="button" role="tab" id="tab-codice" data-mode="codice" aria-selected="false" aria-controls="panel-codice" tabindex="-1">Codice</button>
+                  <button type="button" role="tab" id="tab-scheda" data-mode="scheda" aria-selected="false" aria-controls="panel-scheda" tabindex="-1">Scheda</button>
+                </div>
+              </div>
+            </div>
+            <p id="fit-note" class="fit-note" hidden></p>
+            <div class="stage-scroll">
+              <div id="panel-anteprima" role="tabpanel" aria-labelledby="tab-anteprima">
+                <div class="frame-wrap">
+                  <p class="readout" id="frame-readout">—</p>
+                  <div class="frame" id="frame" data-vp="desktop">
+                    <iframe id="stage-frame" title="Anteprima della sezione" scrolling="no"></iframe>
+                  </div>
+                </div>
+              </div>
+              <div id="panel-codice" role="tabpanel" aria-labelledby="tab-codice" hidden>
+                <div class="code-bar">
+                  <div class="seg" id="code-tabs" role="tablist" aria-label="Linguaggio del codice">
+                    <span class="pill" aria-hidden="true"></span>
+                    <button type="button" role="tab" id="tab-html" data-code="html" aria-selected="true">HTML</button>
+                    <button type="button" role="tab" id="tab-css" data-code="css" aria-selected="false" tabindex="-1">CSS</button>
+                    <button type="button" role="tab" id="tab-js" data-code="js" aria-selected="false" tabindex="-1" hidden>JS</button>
+                    <button type="button" role="tab" id="tab-bundle" data-code="bundle" aria-selected="false" tabindex="-1">Bundle completo</button>
+                  </div>
+                  <button id="code-copy" class="press ghost" type="button">Copia</button>
+                </div>
+                <div class="code-view">
+                  <pre><code id="code-pre"></code></pre>
+                </div>
+              </div>
+              <div id="panel-scheda" role="tabpanel" aria-labelledby="tab-scheda" hidden>
+                <article class="scheda" id="scheda"></article>
+              </div>
+            </div>
+          </section>
+
+          <section id="view-tecniche" class="view" data-view-panel="tecniche" hidden>
+            <div class="tech-tools">
+              <div class="view-head">
+                <h2>Tecniche</h2>
+                <p class="rail-count" id="tech-count"></p>
+              </div>
+              <label class="search-field">
+                <span class="vh">Cerca una tecnica</span>
+                <input id="tech-search" type="search" placeholder="Cerca una tecnica" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+              </label>
+              <div class="seg seg-wrap" id="tech-cats" role="radiogroup" aria-label="Categoria della tecnica">
+                <span class="pill" aria-hidden="true"></span>
+              </div>
+              <div class="toggles" role="group" aria-label="Filtri rapidi">
+                <button class="press toggle" type="button" id="filter-codice" aria-pressed="false"><i aria-hidden="true"></i>Con codice</button>
+                <button class="press toggle" type="button" id="filter-zen" aria-pressed="false" title="Solo le tecniche segnate come tenere"><i aria-hidden="true"></i>Benessere Zen</button>
+                <button class="press toggle" type="button" id="filter-gap" aria-pressed="false"><i aria-hidden="true"></i>Don't Mind the Gap</button>
+              </div>
+            </div>
+            <div class="tech-layout" id="tech-layout">
+              <div class="tech-list" id="tech-list">
+                <p id="tech-empty" class="empty" hidden>Nessuna tecnica con questi filtri.</p>
+              </div>
+              <aside class="detail" id="tech-detail" aria-live="polite">
+                <p id="detail-empty">Seleziona una tecnica per leggere cosa mostra, perché funziona e quando evitarla.</p>
+                <div id="detail-body"></div>
+              </aside>
+            </div>
+          </section>
+
+          <section id="view-dna" class="view" data-view-panel="dna" hidden>
+            <div class="view-scroll">
+              <h2>Style DNA</h2>
+              <p class="dna-lead">Quattro sistemi misurati sull'archivio. I rapporti sono quelli verificati WCAG 2.1 AA.</p>
+              <div class="dna-grid" id="dna-grid"></div>
+            </div>
+          </section>
+
+          <section id="view-craft" class="view" data-view-panel="craft" hidden>
+            <div class="view-scroll">
+              <h2>Craft applicato</h2>
+              <p class="craft-lead">Tecniche della libreria usate in questa board, non solo catalogate.</p>
+              <div class="craft-list" id="craft-list"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <dialog id="search-dialog" aria-labelledby="search-title">
+      <form class="dialog-search" id="search-form" role="search">
+        <h2 id="search-title" class="vh">Cerca tra sezioni e tecniche</h2>
+        <svg class="ico" viewBox="0 0 16 16" aria-hidden="true">
+          <circle cx="7" cy="7" r="4.25" fill="none" stroke="currentColor" stroke-width="1.4"></circle>
+          <path d="M10.2 10.2 L13.2 13.2" fill="none" stroke="currentColor" stroke-width="1.4"></path>
+        </svg>
+        <input id="search-input" type="search" placeholder="Cerca tra sezioni e tecniche" autocomplete="off" spellcheck="false" aria-controls="search-results" aria-autocomplete="list" />
+        <button class="press text-btn" id="search-close" type="button">Chiudi</button>
+      </form>
+      <div id="search-results" role="listbox" aria-label="Risultati"></div>
+    </dialog>
+
+    <dialog id="drawer-dialog" aria-label="Indice delle varianti"></dialog>
+    <dialog id="detail-dialog" aria-label="Dettaglio della tecnica"></dialog>
+    <p id="live" class="vh" aria-live="polite"></p>
+    <p id="boot">Apro l'archivio…</p>
+    <noscript><p>Questa board ha bisogno di JavaScript per montare le anteprime.</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "hero-editoriale-asimmetrica",
+    "sezione": "hero",
+    "sezioneLabel": "Hero section",
+    "titolo": "Hero editoriale asimmetrica",
+    "quandoUsarla": "studi professionali (architettura, avvocati, consulenti), brand artigianali o con una storia da raccontare, portfolio, attività con un'estetica forte (per esempio esoterica/artigianale). Quando la foto o il lavoro contano quanto le parole.",
+    "struttura": "1. Occhiello piccolo (categoria o luogo: «Studio di architettura · Bologna»). 2. Titolo grande su 2–3 righe, allineato a sinistra, che occupa 7 colonne su 12. 3. A destra, leggermente più in basso, un paragrafo breve + CTA principale + link secondario. 4. Sotto, un'immagine larga che esce quasi dai margini, con didascalia. - **Mobile 320–430 px:** occhiello → titolo → paragrafo → CTA (a tutta larghezza o affiancate se ci stanno) → immagine con didascalia. Le colonne diventano una sola pila; l'asimmetria si ritrova solo nell'allineamento a sinistra.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Rivelazione con maschera",
+      "Lettere leggermente più strette nei titoli grandi",
+      "Etichetta del bottone con l'azione reale"
+    ],
+    "cosaEvitare": "titolo centrato «di default» che annulla l'effetto editoriale; video di sfondo pesanti; testo sopra la foto senza controllo del contrasto; due CTA con lo stesso peso visivo.",
+    "campiDati": [
+      {
+        "slot": "eyebrow",
+        "label": "Occhiello / categoria e luogo",
+        "placeholder": "Studio di architettura · Bologna"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Spazi che respirano, pensati per chi ci vive."
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Progettiamo case e studi su misura, dal primo sopralluogo alla consegna."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Guarda i progetti"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Richiedi un sopralluogo"
+      },
+      {
+        "slot": "caption",
+        "label": "Didascalia immagine",
+        "placeholder": "Casa in centro, 2026 — ristrutturazione completa"
+      }
+    ],
+    "files": {
+      "html": "sezioni/hero-editoriale-asimmetrica.html",
+      "css": "sezioni/hero-editoriale-asimmetrica.css",
+      "js": null
+    }
+  },
+  {
+    "id": "hero-prodotto-centrata",
+    "sezione": "hero",
+    "sezioneLabel": "Hero section",
+    "titolo": "Hero prodotto centrata",
+    "quandoUsarla": "landing SaaS, app, prodotti digitali, e-commerce con un prodotto di punta. Quando c'è una schermata o una foto prodotto da mostrare subito sotto la promessa.",
+    "struttura": "1. Badge/annuncio piccolo in alto («Novità: prenotazioni online»). 2. Titolo centrato con la promessa principale. 3. Sottotitolo di una o due righe. 4. CTA principale + CTA secondaria. 5. Riga di rassicurazione breve («Nessuna carta richiesta», «Risposta entro 24 ore»). 6. Immagine/demo del prodotto dentro una cornice, che sbuca dal bordo inferiore della hero. - **Mobile 320–430 px:** stesso ordine; le CTA si impilano a tutta larghezza; la demo resta visibile (almeno la parte alta) senza scorrere troppo.",
+    "stiliAdatti": [
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Scaglionamento",
+      "Animazione che si accorcia visita dopo visita",
+      "Conferma con impulso",
+      "Mettere in scena il fuoco"
+    ],
+    "cosaEvitare": "demo così in basso che su mobile non si vede; badge animati che lampeggiano; titolo generico («La soluzione per il tuo business»); tre o più CTA.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Il gestionale semplice per il tuo negozio."
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Ordini, magazzino e clienti in un'unica schermata. Pronto in un pomeriggio."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Prova gratis 14 giorni"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Guarda la demo"
+      },
+      {
+        "slot": "note",
+        "label": "Nota breve / rassicurazione",
+        "placeholder": "Nessuna carta richiesta · Disdici quando vuoi"
+      }
+    ],
+    "files": {
+      "html": "sezioni/hero-prodotto-centrata.html",
+      "css": "sezioni/hero-prodotto-centrata.css",
+      "js": null
+    }
+  },
+  {
+    "id": "hero-split-locale",
+    "sezione": "hero",
+    "sezioneLabel": "Hero section",
+    "titolo": "Hero split per attività locale",
+    "quandoUsarla": "attività locali ad alta conversione: parrucchieri, centri estetici, officine, dentisti, ristoranti, artigiani. Chi arriva vuole sapere subito *cosa fai, dove sei, se sei aperto e come prenotare*.",
+    "struttura": "1. Nome attività / occhiello con zona («Centro estetico · Trastevere, Roma»). 2. Titolo con il servizio principale. 3. Riga di fiducia: valutazione + numero recensioni + «Aperto ora · chiude alle 19:30». 4. Due azioni: **Prenota** (principale) e **Chiama** o **WhatsApp** (secondaria, `tel:`/`https://wa.me/`). 5. Foto reale del locale o del lavoro. - **Mobile 320–430 px:** foto in alto (ritagliata 4:3 o 3:2, non a tutto schermo) → occhiello → titolo → fiducia → pulsanti impilati a tutta larghezza. La foto non deve spingere i pulsanti sotto la piega.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Etichetta del bottone con l'azione reale",
+      "Legge di Fitts",
+      "Testo leggibile sopra le foto"
+    ],
+    "cosaEvitare": "carosello automatico di foto; numero di telefono non cliccabile; orari nascosti nel footer; foto stock che non mostrano il locale reale; pulsante «Prenota» che porta a un modulo lunghissimo. ---",
+    "campiDati": [
+      {
+        "slot": "eyebrow",
+        "label": "Occhiello / categoria e luogo",
+        "placeholder": "Centro estetico · Trastevere, Roma"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Trattamenti viso su misura, senza fretta."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Prenota un appuntamento"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Chiama il centro"
+      },
+      {
+        "slot": "hours",
+        "label": "Orari di apertura",
+        "placeholder": "Aperto ora · chiude alle 19:30"
+      }
+    ],
+    "files": {
+      "html": "sezioni/hero-split-locale.html",
+      "css": "sezioni/hero-split-locale.css",
+      "js": null
+    }
+  },
+  {
+    "id": "trust-fascia-loghi-numeri",
+    "sezione": "trust",
+    "sezioneLabel": "Trust & Social Proof",
+    "titolo": "Fascia loghi e numeri fermi",
+    "quandoUsarla": "subito sotto la hero, per SaaS B2B, studi professionali con clienti riconoscibili, fornitori di PMI. Funziona anche per attività locali sostituendo i loghi con certificazioni, premi o «dal 1998».",
+    "struttura": "1. Frase breve di contesto («Scelti da 300 attività in Italia»). 2. Riga di loghi monocromatici (5–6), tutti alla stessa altezza ottica. 3. Sotto, 3 numeri chiave con etichetta («+300 clienti», «4,9/5 su Google», «24 h risposta media»). - **Mobile 320–430 px:** loghi in griglia 3 + 2 (o 2 colonne) invece di una striscia che scorre; numeri in colonna o 3 colonne strette se le cifre sono corte.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "fermi",
+      "(niente marquee infinito: distrae e viola la calma);",
+      "se un numero si aggiorna;"
+    ],
+    "cosaEvitare": "loghi colorati di dimensioni diverse che litigano tra loro; loghi inventati o non autorizzati; numeri senza fonte o senza etichetta; strisce che scorrono all'infinito.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Scelti da oltre 300 attività in Italia"
+      }
+    ],
+    "files": {
+      "html": "sezioni/trust-fascia-loghi-numeri.html",
+      "css": "sezioni/trust-fascia-loghi-numeri.css",
+      "js": null
+    }
+  },
+  {
+    "id": "trust-muro-recensioni",
+    "sezione": "trust",
+    "sezioneLabel": "Trust & Social Proof",
+    "titolo": "Muro recensioni verificate",
+    "quandoUsarla": "attività locali, e-commerce, studi professionali: ovunque le recensioni siano la prova principale. Meglio 3–6 recensioni vere e verificabili che 20 brevi.",
+    "struttura": "1. Titolo di sezione + riepilogo («4,9 su 5 · 212 recensioni su Google» con link alla fonte). 2. Griglia di schede recensione: stelle (con testo per screen reader), testo breve, nome + iniziale, data, etichetta «Recensione verificata su Google». 3. Link «Leggi tutte le recensioni» verso la fonte. - **Mobile 320–430 px:** una scheda per riga, oppure carosello **manuale** con scorrimento a scatto e scheda successiva che fa capolino (mai automatico).",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Vicinanza",
+      "Scheda rapida dal basso",
+      "Interlinea più ampia nei testi lunghi"
+    ],
+    "cosaEvitare": "recensioni inventate o senza fonte; carosello automatico; virgolette enormi decorative che rubano spazio; testo tagliato con «...» senza modo di leggere il resto.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Cosa dicono i clienti"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "4,9 su 5 · 212 recensioni su Google"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Leggi tutte le recensioni"
+      }
+    ],
+    "files": {
+      "html": "sezioni/trust-muro-recensioni.html",
+      "css": "sezioni/trust-muro-recensioni.css",
+      "js": null
+    }
+  },
+  {
+    "id": "trust-caso-prima-dopo",
+    "sezione": "trust",
+    "sezioneLabel": "Trust & Social Proof",
+    "titolo": "Caso studio prima / dopo",
+    "quandoUsarla": "chi vende un risultato visibile o misurabile: ristrutturazioni, estetica, dentisti, palestre, agenzie, consulenti. Un solo caso raccontato bene vale più di molte testimonianze generiche.",
+    "struttura": "1. Occhiello «Caso studio» + titolo con il risultato («Da bilocale buio a casa luminosa in 6 settimane»). 2. Due immagini affiancate **Prima** / **Dopo**, ciascuna con la sua etichetta ben visibile. 3. Tre dati del progetto (durata, intervento, risultato) in una lista compatta. 4. Citazione breve del cliente + link al caso completo. - **Mobile 320–430 px:** immagini Prima/Dopo una sopra l'altra (o affiancate se restano leggibili, ≥ 150 px ciascuna); dati in colonna.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "solo come extra",
+      "e con alternativa a due immagini separate (il trascinamento va gestito con",
+      "); etichette Prima/Dopo sempre testuali;"
+    ],
+    "cosaEvitare": "cursore prima/dopo come unico modo per vedere il confronto; foto prima/dopo con luce o inquadratura diverse (sembra manipolato); risultati non verificabili; etichette solo a colore. ---",
+    "campiDati": [
+      {
+        "slot": "eyebrow",
+        "label": "Occhiello / categoria e luogo",
+        "placeholder": "Caso studio"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Da bilocale buio a casa luminosa in 6 settimane"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Leggi il caso completo"
+      },
+      {
+        "slot": "caption",
+        "label": "Didascalia immagine",
+        "placeholder": "Prima"
+      }
+    ],
+    "files": {
+      "html": "sezioni/trust-caso-prima-dopo.html",
+      "css": "sezioni/trust-caso-prima-dopo.css",
+      "js": null
+    }
+  },
+  {
+    "id": "servizi-bento-funzionale",
+    "sezione": "servizi",
+    "sezioneLabel": "Servizi / Caratteristiche / Prodotti",
+    "titolo": "Griglia bento funzionale",
+    "quandoUsarla": "SaaS e prodotti con più funzioni, attività con un servizio principale e alcuni secondari, e-commerce con categorie di peso diverso. La griglia «bento» serve a dare **più spazio a ciò che conta di più**, non a decorare.",
+    "struttura": "1. Titolo di sezione + sottotitolo. 2. Griglia a 4 colonne: una cella grande (2×2) per il servizio/funzione principale, 2–4 celle normali per gli altri. 3. Ogni cella: icona o piccola immagine, titolo, una frase, eventuale link. - **Mobile 320–430 px:** una colonna; la cella principale resta prima e più alta, le altre seguono in ordine di importanza. Niente celle affiancate sotto i 360 px se il testo si stringe troppo.",
+    "stiliAdatti": [
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Ombra sottile al posto del bordo",
+      "Effetto Von Restorff",
+      "Mettere in scena il fuoco"
+    ],
+    "cosaEvitare": "celle tutte uguali (la bento perde senso) o tutte diverse (caos); animazioni dentro ogni cella; testo lungo nelle celle piccole; immagini decorative senza funzione.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Tutto quello che serve al tuo negozio"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Una funzione principale, e intorno gli strumenti che la completano."
+      }
+    ],
+    "files": {
+      "html": "sezioni/servizi-bento-funzionale.html",
+      "css": "sezioni/servizi-bento-funzionale.css",
+      "js": null
+    }
+  },
+  {
+    "id": "servizi-lista-numerata",
+    "sezione": "servizi",
+    "sezioneLabel": "Servizi / Caratteristiche / Prodotti",
+    "titolo": "Lista servizi numerata",
+    "quandoUsarla": "studi professionali e servizi su misura (consulenza, progettazione, trattamenti), processi «come funziona» in 3–5 passi. Stile da rivista: molto testo ben ordinato, poche immagini.",
+    "struttura": "1. Titolo di sezione a sinistra (colonna stretta, resta visibile su desktop). 2. Lista di righe: numero grande (01, 02, 03), nome del servizio, descrizione di 1–2 righe, eventuale prezzo «da» o durata, link. 3. Ogni riga separata da una linea sottile. - **Mobile 320–430 px:** titolo sopra; ogni riga con numero piccolo a sinistra e contenuto a destra, oppure numero sopra il titolo se i numeri sono grandi.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Cifre a larghezza fissa",
+      "Vicinanza",
+      "Anteprima del contesto di un collegamento"
+    ],
+    "cosaEvitare": "numeri decorativi più importanti del nome del servizio; righe cliccabili senza segnale visivo; descrizioni di 5 righe; `sticky` su mobile che ruba spazio.",
+    "campiDati": [
+      {
+        "slot": "eyebrow",
+        "label": "Occhiello / categoria e luogo",
+        "placeholder": "Servizi"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Come lavoriamo, passo dopo passo"
+      }
+    ],
+    "files": {
+      "html": "sezioni/servizi-lista-numerata.html",
+      "css": "sezioni/servizi-lista-numerata.css",
+      "js": null
+    }
+  },
+  {
+    "id": "servizi-schede-micro-stato",
+    "sezione": "servizi",
+    "sezioneLabel": "Servizi / Caratteristiche / Prodotti",
+    "titolo": "Schede con micro-stato «Scelto»",
+    "quandoUsarla": "listini di servizi prenotabili (trattamenti, tagli, consulenze a pacchetto), cataloghi con poche opzioni, prodotti con varianti semplici. Ogni scheda mostra un piccolo stato utile: durata, prezzo, disponibilità, «selezionato».",
+    "struttura": "1. Titolo di sezione + eventuale filtro a pillole (massimo 4–5). 2. Griglia di schede: nome, descrizione breve, riga di stato (durata · prezzo), pulsante «Scegli» / «Prenota». 3. La scheda scelta cambia stato (bordo accento + etichetta «Scelto ✓»). - **Mobile 320–430 px:** una scheda per riga; il pulsante a tutta larghezza in fondo alla scheda, facile da raggiungere col pollice.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Conferma con impulso",
+      "Cambio di icona",
+      "Pausa breve dopo la scelta, prima che l'elemento sparisca",
+      "Contrasto sufficiente anche sugli elementi non testuali"
+    ],
+    "cosaEvitare": "scheda interamente cliccabile che contiene anche un pulsante (doppio bersaglio confuso); stato indicato solo dal colore; prezzi nascosti fino al clic; hover come unico segnale (su mobile non esiste). ---",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Scegli il trattamento"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Scegli"
+      }
+    ],
+    "files": {
+      "html": "sezioni/servizi-schede-micro-stato.html",
+      "css": "sezioni/servizi-schede-micro-stato.css",
+      "js": "sezioni/servizi-schede-micro-stato.js"
+    }
+  },
+  {
+    "id": "pricing-3-piani-toggle",
+    "sezione": "pricing",
+    "sezioneLabel": "Pricing / Offerte",
+    "titolo": "3 piani con toggle mensile/annuale",
+    "quandoUsarla": "SaaS, abbonamenti, palestre, corsi, servizi in formula mensile. Quando ci sono 2–4 formule e un piano da consigliare.",
+    "struttura": "1. Titolo + sottotitolo. 2. Interruttore **Mensile / Annuale** (due pulsanti con `aria-pressed`), con nota «−20% con l'annuale». 3. Tre schede piano: nome, prezzo (con periodo), a chi è adatto in una riga, 4–6 voci incluse, CTA con l'azione reale. 4. Il piano consigliato ha etichetta «Consigliato» e bordo/fondo accentato (*Effetto Von Restorff*). - **Mobile 320–430 px:** piani impilati, **consigliato per primo**; prezzo e CTA sempre visibili senza scorrere dentro la scheda.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Cifre a larghezza fissa",
+      "Legge di Hick",
+      "Spunta che si disegna nel cerchio"
+    ],
+    "cosaEvitare": "prezzi che cambiano senza dire se sono IVA inclusa o annuale/mensile; 5+ piani; piano consigliato che su mobile finisce in fondo; toggle minuscolo; asterischi con costi nascosti.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Un piano per ogni fase"
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Scegli Pro"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Inizia con Base"
+      }
+    ],
+    "files": {
+      "html": "sezioni/pricing-3-piani-toggle.html",
+      "css": "sezioni/pricing-3-piani-toggle.css",
+      "js": "sezioni/pricing-3-piani-toggle.js"
+    }
+  },
+  {
+    "id": "pricing-confronto-servizi",
+    "sezione": "pricing",
+    "sezioneLabel": "Pricing / Offerte",
+    "titolo": "Tabella confronto servizi",
+    "quandoUsarla": "servizi e PMI con listino chiaro ma non a piani (trattamenti, tagliandi, pacchetti fotografici, lezioni). Chi guarda vuole confrontare *cosa include* e *quanto costa* in pochi secondi.",
+    "struttura": "1. Titolo + nota sui prezzi («IVA inclusa», «prezzi indicativi»). 2. Tabella essenziale: servizio · cosa include · durata · prezzo. Massimo 5–7 righe, 4 colonne. 3. Riga consigliata evidenziata con etichetta testuale. 4. Sotto, CTA unica («Prenota» o «Chiedi disponibilità»). - **Mobile 320–430 px:** la tabella diventa una lista di schede: nome servizio e prezzo sulla stessa riga, sotto «cosa include» e durata. Niente scorrimento orizzontale.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Cifre a larghezza fissa",
+      "Vicinanza"
+    ],
+    "cosaEvitare": "tabelle larghe con scorrimento orizzontale su mobile; «da» senza spiegare da cosa dipende; righe zebrate molto contrastate; confronti con spunte e croci senza testo alternativo.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Listino trattamenti"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Prezzi IVA inclusa. Per esigenze particolari prepariamo un preventivo."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Prenota un trattamento"
+      }
+    ],
+    "files": {
+      "html": "sezioni/pricing-confronto-servizi.html",
+      "css": "sezioni/pricing-confronto-servizi.css",
+      "js": null
+    }
+  },
+  {
+    "id": "pricing-richiedi-preventivo",
+    "sezione": "pricing",
+    "sezioneLabel": "Pricing / Offerte",
+    "titolo": "Fascia richiedi preventivo",
+    "quandoUsarla": "lavori su misura (ristrutturazioni, eventi, siti web, artigiani, traslochi) dove un prezzo fisso non è onesto. La sezione sostituisce il listino con **trasparenza sul metodo**: da cosa dipende il prezzo, fasce indicative, tempi di risposta.",
+    "struttura": "1. Titolo («Quanto costa? Dipende da tre cose.»). 2. Tre fattori che determinano il prezzo (es. superficie, materiali, tempi), ognuno con una frase. 3. Fascia indicativa («I nostri progetti partono da 3.500 €») o esempi reali di preventivi. 4. Cosa succede dopo la richiesta («Sopralluogo gratuito · preventivo entro 5 giorni · nessun obbligo»). 5. CTA «Richiedi un preventivo» + contatto alternativo. - **Mobile 320–430 px:** fattori in colonna numerati; CTA a tutta larghezza; rassicurazioni subito sotto il pulsante.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Etichetta del bottone con l'azione reale",
+      "Passi di un flusso",
+      "Modulo inviato che si riduce a una conferma compatta"
+    ],
+    "cosaEvitare": "«Contattaci per il prezzo» senza nessuna indicazione (sembra che si nasconda qualcosa); modulo di preventivo con 12 campi; promesse di tempi non mantenibili; fascia di prezzo in caratteri minuscoli. ---",
+    "campiDati": [
+      {
+        "slot": "eyebrow",
+        "label": "Occhiello / categoria e luogo",
+        "placeholder": "Preventivi"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Quanto costa? Dipende da tre cose."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Richiedi un preventivo"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Scrivici su WhatsApp"
+      }
+    ],
+    "files": {
+      "html": "sezioni/pricing-richiedi-preventivo.html",
+      "css": "sezioni/pricing-richiedi-preventivo.css",
+      "js": null
+    }
+  },
+  {
+    "id": "faq-accordion-ricerca",
+    "sezione": "faq",
+    "sezioneLabel": "FAQ",
+    "titolo": "FAQ accordion con ricerca",
+    "quandoUsarla": "siti con molte domande (10+): e-commerce (spedizioni, resi, pagamenti), SaaS, studi con procedure. La ricerca filtra e **apre da sola** le risposte che contengono il testo cercato.",
+    "struttura": "1. Titolo «Domande frequenti». 2. Campo di ricerca con etichetta visibile + conteggio risultati annunciato («3 risposte trovate»). 3. Lista di `<details>`/`<summary>`: domanda come riga cliccabile alta ≥ 48 px, icona +/− a destra. 4. Se nessun risultato: messaggio che propone il contatto («Non trovi la risposta? Scrivici»). - **Mobile 320–430 px:** stesso ordine, tutto a colonna singola; campo di ricerca a tutta larghezza.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Ricerca nella pagina che apre le sezioni chiuse",
+      "Cambio di icona",
+      "non si anima",
+      ";"
+    ],
+    "cosaEvitare": "ricerca che nasconde le risposte senza aprirle; animare l'altezza; domande senza possibilità di tornare allo stato iniziale dopo la ricerca; usare il placeholder al posto dell'etichetta.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Domande frequenti"
+      }
+    ],
+    "files": {
+      "html": "sezioni/faq-accordion-ricerca.html",
+      "css": "sezioni/faq-accordion-ricerca.css",
+      "js": "sezioni/faq-accordion-ricerca.js"
+    }
+  },
+  {
+    "id": "faq-due-colonne",
+    "sezione": "faq",
+    "sezioneLabel": "FAQ",
+    "titolo": "FAQ a due colonne",
+    "quandoUsarla": "poche domande (4–8), tutte importanti: landing di servizi, attività locali, pagine evento. Le risposte sono **già aperte**: nessun clic, si legge e basta.",
+    "struttura": "1. Titolo di sezione (a sinistra su desktop). 2. Griglia a 2 colonne di coppie domanda/risposta (`<dl>`), domanda in grassetto, risposta sotto. 3. Link finale «Hai un'altra domanda? Contattaci». - **Mobile 320–430 px:** una colonna; le coppie restano nello stesso ordine di lettura.",
+    "stiliAdatti": [
+      "editoriale",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Vicinanza",
+      "Interlinea più ampia nei testi lunghi"
+    ],
+    "cosaEvitare": "nascondere dietro un accordion 4 risposte brevi; risposte lunghissime in due colonne (stancano); ordine a zig-zag che confonde la lettura.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Domande frequenti"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Le risposte alle domande che ci fate più spesso."
+      }
+    ],
+    "files": {
+      "html": "sezioni/faq-due-colonne.html",
+      "css": "sezioni/faq-due-colonne.css",
+      "js": null
+    }
+  },
+  {
+    "id": "faq-raggruppate-tema",
+    "sezione": "faq",
+    "sezioneLabel": "FAQ",
+    "titolo": "FAQ raggruppate per tema",
+    "quandoUsarla": "molte domande su temi diversi (es. «Prenotazioni», «Pagamenti», «Dopo il trattamento»), pagine di aiuto, scuole e corsi. I gruppi permettono di saltare subito al tema giusto.",
+    "struttura": "1. Titolo di sezione. 2. Indice dei temi come pillole-ancora (su desktop colonna laterale fissa). 3. Per ogni tema: titolo del gruppo + accordion `<details>`. 4. Blocco finale di contatto. - **Mobile 320–430 px:** pillole dei temi in riga scorrevole orizzontale sotto il titolo; gruppi uno sotto l'altro.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Riprendere la lettura da dove si era rimasti"
+    ],
+    "cosaEvitare": "gruppi con una sola domanda; schede (tab) che nascondono temi senza far capire che esistono; ancore che finiscono sotto l'header fisso; più di 5–6 temi. ---",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Domande frequenti"
+      }
+    ],
+    "files": {
+      "html": "sezioni/faq-raggruppate-tema.html",
+      "css": "sezioni/faq-raggruppate-tema.css",
+      "js": null
+    }
+  },
+  {
+    "id": "contatti-form-3-campi",
+    "sezione": "contatti",
+    "sezioneLabel": "Contatti / Prenotazione",
+    "titolo": "Modulo contatti 3 campi",
+    "quandoUsarla": "primo contatto generico per studi, freelance, PMI, SaaS («parliamo del tuo progetto»). Tre campi bastano per rispondere: nome, contatto, messaggio.",
+    "struttura": "1. Titolo + frase su tempi e modo di risposta («Ti rispondiamo entro 1 giorno lavorativo»). 2. Campo **Nome** con etichetta sopra. 3. Campo **Email o telefono** con etichetta e testo di aiuto sotto. 4. Campo **Messaggio** (area di testo). 5. Nota privacy breve + pulsante «Invia la richiesta». 6. Dopo l'invio: conferma compatta al posto del modulo, con il passo successivo. - **Mobile 320–430 px:** stesso ordine; campi e pulsante a tutta larghezza; tastiera corretta (`type=\"email\"`, `autocomplete`).",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Etichetta e aiuto fuori dal campo, non nel testo segnaposto",
+      "Errore accanto al campo, solo dopo che la persona lo ha lasciato",
+      "Area di testo che cresce senza scatti",
+      "Modulo inviato che si riduce a una conferma compatta",
+      "Pagina di conferma con la regola importante e il passo successivo utile"
+    ],
+    "cosaEvitare": "8 campi obbligatori per un primo contatto; errori mostrati mentre si scrive; errori solo in cima alla pagina; conferma che sparisce dopo pochi secondi; captcha invasivi.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Raccontaci cosa ti serve"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Ti rispondiamo entro 1 giorno lavorativo."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Invia la richiesta"
+      }
+    ],
+    "files": {
+      "html": "sezioni/contatti-form-3-campi.html",
+      "css": "sezioni/contatti-form-3-campi.css",
+      "js": "sezioni/contatti-form-3-campi.js"
+    }
+  },
+  {
+    "id": "contatti-split-diretti",
+    "sezione": "contatti",
+    "sezioneLabel": "Contatti / Prenotazione",
+    "titolo": "Split contatti diretti + mappa al tocco",
+    "quandoUsarla": "attività locali e negozi dove molti preferiscono chiamare, scrivere su WhatsApp o passare di persona. Metà sezione: contatti diretti, orari, mappa; metà: modulo.",
+    "struttura": "1. Titolo di sezione. 2. Colonna contatti: pulsanti grandi **Chiama**, **WhatsApp**, **Indicazioni**; indirizzo; orari in tabella (giorno aperto evidenziato); mappa statica o link alla mappa (niente iframe pesante al caricamento). 3. Colonna modulo: nome, contatto, messaggio. - **Mobile 320–430 px:** prima i contatti diretti (chi arriva da mobile spesso vuole chiamare), poi orari e indirizzo, poi il modulo. Pulsanti di contatto a tutta larghezza.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Copia liquida",
+      "Frequenza d'uso"
+    ],
+    "cosaEvitare": "solo un modulo, senza telefono né indirizzo; mappa iframe che rallenta la pagina; orari in un'immagine; numero WhatsApp che apre una chat senza messaggio iniziale utile.",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Vieni a trovarci o scrivici"
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Chiama 06 0000 0000"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Scrivi su WhatsApp"
+      },
+      {
+        "slot": "address",
+        "label": "Indirizzo fisico",
+        "placeholder": "Via dei Genovesi 12, 00153 Roma Apri le indicazioni"
+      }
+    ],
+    "files": {
+      "html": "sezioni/contatti-split-diretti.html",
+      "css": "sezioni/contatti-split-diretti.css",
+      "js": null
+    }
+  },
+  {
+    "id": "contatti-prenotazione-rapida",
+    "sezione": "contatti",
+    "sezioneLabel": "Contatti / Prenotazione",
+    "titolo": "Prenotazione rapida a slot",
+    "quandoUsarla": "servizi su appuntamento: parrucchieri, estetiste, studi medici, consulenze, ristoranti. Obiettivo: scegliere servizio, giorno e ora in pochi tocchi, senza account.",
+    "struttura": "1. Titolo «Prenota in 3 passaggi» + indicatore dei passi (facoltativo). 2. **Servizio**: scelta a schede/radio grandi. 3. **Giorno**: striscia di 7 giorni scorrevole, con giorno e numero. 4. **Ora**: griglia di orari disponibili (gli occupati disattivati e barrati). 5. Riepilogo compatto («Pulizia viso · sab 19 dic · 15:30») + campo nome e telefono + «Conferma la prenotazione». - **Mobile 320–430 px:** passi uno sotto l'altro; giorni e orari come bersagli ≥ 44 px; pulsante di conferma a tutta larghezza, eventualmente fisso in basso quando il riepilogo è completo.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Passi di un flusso",
+      "Pausa breve dopo la scelta, prima che l'elemento sparisca",
+      "Conferma con impulso",
+      "Pagina di conferma con la regola importante e il passo successivo utile",
+      "Cifre a larghezza fissa"
+    ],
+    "cosaEvitare": "obbligo di creare un account per prenotare; calendario mensile minuscolo su mobile; orari occupati che spariscono (meglio disattivati: si capisce che esistono); riepilogo assente prima della conferma; nessuna regola di disdetta. ---",
+    "campiDati": [
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Prenota in 3 passaggi"
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Conferma la prenotazione"
+      },
+      {
+        "slot": "note",
+        "label": "Nota breve / rassicurazione",
+        "placeholder": "Puoi disdire gratuitamente fino a 24 ore prima."
+      }
+    ],
+    "files": {
+      "html": "sezioni/contatti-prenotazione-rapida.html",
+      "css": "sezioni/contatti-prenotazione-rapida.css",
+      "js": "sezioni/contatti-prenotazione-rapida.js"
+    }
+  },
+  {
+    "id": "footer-editoriale-colonne",
+    "sezione": "footer",
+    "sezioneLabel": "Footer",
+    "titolo": "Footer editoriale a colonne",
+    "quandoUsarla": "siti con più pagine (studi, SaaS, e-commerce medi): serve una mappa ordinata di link, dati societari e social, senza essere invadente.",
+    "struttura": "1. Riga superiore: logo/nome + frase breve di posizionamento. 2. 3–4 colonne di link con titolo: *Servizi*, *Azienda*, *Risorse*, *Contatti*. 3. Riga inferiore: © anno, P. IVA, Privacy, Cookie, social. - **Mobile 320–430 px:** nome e frase in alto; colonne impilate (oppure richiudibili con `<details>` se i link sono tanti); riga legale in fondo, a capo libera.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech"
+    ],
+    "microInterazioni": [
+      "Informazioni ripetute raccolte in un sottotitolo"
+    ],
+    "cosaEvitare": "footer gigante con 40 link; testo grigio troppo chiaro (sotto 4,5:1); colonne che su mobile diventano un muro; dati legali mancanti (P. IVA, privacy).",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Studio Lumen"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Servizi"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Progetti di interni a misura di chi li abita."
+      },
+      {
+        "slot": "phone",
+        "label": "Numero di telefono",
+        "placeholder": "011 000 0000"
+      },
+      {
+        "slot": "email",
+        "label": "Indirizzo email",
+        "placeholder": "ciao@example.com"
+      }
+    ],
+    "files": {
+      "html": "sezioni/footer-editoriale-colonne.html",
+      "css": "sezioni/footer-editoriale-colonne.css",
+      "js": null
+    }
+  },
+  {
+    "id": "footer-cta-finale",
+    "sezione": "footer",
+    "sezioneLabel": "Footer",
+    "titolo": "Footer con CTA finale",
+    "quandoUsarla": "landing page e siti di servizi dove il footer è l'ultimo momento per convertire: chi è arrivato in fondo è interessato. Un grande invito all'azione sopra i link essenziali.",
+    "struttura": "1. Blocco CTA: titolo grande («Parliamo del tuo progetto?»), una riga di supporto, CTA principale + contatto alternativo. 2. Riga con nome, link essenziali (max 5–6) e contatti. 3. Riga legale. - **Mobile 320–430 px:** titolo CTA un po' più piccolo ma sempre dominante; pulsanti impilati a tutta larghezza; link essenziali su due righe.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Regola del picco e della fine",
+      "Rivelazione con maschera",
+      "Etichetta del bottone con l'azione reale"
+    ],
+    "cosaEvitare": "CTA finale uguale a quella della hero parola per parola senza motivo; due CTA principali in competizione; titolo enorme che su mobile va a capo in 6 righe; newsletter obbligatoria in evidenza al posto del contatto.",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Studio Lumen"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Parliamo del tuo progetto?"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Raccontaci l'idea: ti rispondiamo entro un giorno lavorativo."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Richiedi un preventivo"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Scrivi una email"
+      }
+    ],
+    "files": {
+      "html": "sezioni/footer-cta-finale.html",
+      "css": "sezioni/footer-cta-finale.css",
+      "js": null
+    }
+  },
+  {
+    "id": "footer-negozio-locale",
+    "sezione": "footer",
+    "sezioneLabel": "Footer",
+    "titolo": "Footer negozio locale",
+    "quandoUsarla": "negozi, ristoranti, studi e attività di quartiere: il footer deve rispondere a «dove siete, quando siete aperti, come vi contatto».",
+    "struttura": "1. Nome attività + indirizzo con link «Indicazioni». 2. Orari compatti (oggi in evidenza). 3. Contatti: telefono, WhatsApp, email. 4. Social + riga legale. - **Mobile 320–430 px:** blocchi impilati nell'ordine indirizzo → orari → contatti; telefono e WhatsApp come pulsanti grandi.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Copia liquida"
+    ],
+    "cosaEvitare": "footer senza orari per un negozio fisico; orari in formato immagine; mappa enorme che allunga la pagina; social come unica via di contatto. ---",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Panificio Aurora"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Orari"
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Chiama"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "WhatsApp"
+      },
+      {
+        "slot": "email",
+        "label": "Indirizzo email",
+        "placeholder": "info@example.com"
+      },
+      {
+        "slot": "address",
+        "label": "Indirizzo fisico",
+        "placeholder": "Via Garibaldi 8, 10122 Torino Indicazioni stradali"
+      }
+    ],
+    "files": {
+      "html": "sezioni/footer-negozio-locale.html",
+      "css": "sezioni/footer-negozio-locale.css",
+      "js": null
+    }
+  },
+  {
+    "id": "nav-header-drawer",
+    "sezione": "navigazione",
+    "sezioneLabel": "Navigazione mobile & header",
+    "titolo": "Header con drawer mobile",
+    "quandoUsarla": "quasi tutti i siti con 4–7 pagine. Header pulito con logo, link su desktop, **una CTA sempre visibile** e menu a cassetto accessibile su mobile.",
+    "struttura": "1. Logo/nome a sinistra. 2. Link di navigazione al centro/destra (solo desktop ≥ 56 rem). 3. CTA principale («Prenota», «Preventivo») sempre visibile, anche su mobile se ci sta; altrimenti dentro il cassetto ma ripetuta. 4. Pulsante menu (☰) solo su mobile, con `aria-expanded`. 5. Cassetto: link grandi (≥ 48 px), CTA, contatto rapido; si chiude con ✕, Esc o tocco fuori; il fuoco resta dentro finché è aperto. - **Mobile 320–430 px:** logo + CTA compatta + pulsante menu; cassetto da destra a tutta altezza o a schermo intero.",
+    "stiliAdatti": [
+      "editoriale",
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Ingresso di un pannello",
+      "Cambio di icona",
+      "Cassetto laterale che spinge la schermata",
+      "Sottomenu che resta aperto mentre il puntatore ci arriva in diagonale",
+      "Tempi sotto i 300 ms"
+    ],
+    "cosaEvitare": "CTA nascosta dentro il menu su mobile per attività che vivono di prenotazioni; menu senza chiusura da tastiera; icona ☰ senza etichetta accessibile; header fisso che copre le ancore (usare `scroll-margin-top`).",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Centro Aurora"
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Prenota"
+      },
+      {
+        "slot": "cta_secondary",
+        "label": "Testo bottone secondario",
+        "placeholder": "Chiama"
+      }
+    ],
+    "files": {
+      "html": "sezioni/nav-header-drawer.html",
+      "css": "sezioni/nav-header-drawer.css",
+      "js": "sezioni/nav-header-drawer.js"
+    }
+  },
+  {
+    "id": "nav-barra-basso-mobile",
+    "sezione": "navigazione",
+    "sezioneLabel": "Navigazione mobile & header",
+    "titolo": "Barra in basso mobile con safe area",
+    "quandoUsarla": "mobile per e-commerce, attività locali e servizi su prenotazione: le azioni più frequenti (Chiama, WhatsApp, Prenota, Carrello) restano sotto il pollice. Su desktop resta un header normale.",
+    "struttura": "1. Header in alto minimale (logo + menu). 2. Barra fissa in basso, solo sotto 48 rem: 3–5 voci con icona + etichetta testuale; una voce principale evidenziata (es. «Prenota»). 3. Spazio in fondo alla pagina pari all'altezza della barra, più `env(safe-area-inset-bottom)` per gli iPhone. - **Mobile 320–430 px:** voci distribuite in parti uguali, bersagli ≥ 48 px, etichette sempre visibili (mai solo icone).",
+    "stiliAdatti": [
+      "neobrutalismo",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Pillola flottante",
+      "Icone della barra che si animano",
+      "Ricerca in basso",
+      "Legge di Fitts",
+      "Legge di Hick"
+    ],
+    "cosaEvitare": "barra in basso che copre il footer o il pulsante di invio di un modulo; icone senza etichetta; 6+ voci; doppione della barra cookie che si sovrappone; ignorare la safe area in basso su iPhone.",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Centro Aurora"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Trattamenti viso su misura"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Contenuto della pagina…"
+      },
+      {
+        "slot": "phone",
+        "label": "Numero di telefono",
+        "placeholder": "Chiama"
+      }
+    ],
+    "files": {
+      "html": "sezioni/nav-barra-basso-mobile.html",
+      "css": "sezioni/nav-barra-basso-mobile.css",
+      "js": null
+    }
+  },
+  {
+    "id": "nav-header-compatto",
+    "sezione": "navigazione",
+    "sezioneLabel": "Navigazione mobile & header",
+    "titolo": "Header compatto allo scorrimento",
+    "quandoUsarla": "pagine lunghe (landing, listini, articoli) dove l'header deve lasciare spazio al contenuto dopo i primi pixel di scorrimento, restando raggiungibile.",
+    "struttura": "1. In cima: header alto (logo grande, eventuale riga con telefono/orari per attività locali). 2. Dopo ~40–80 px di scorrimento: header più basso, logo ridotto, fondo più opaco e ombra sottile; la CTA resta. 3. Opzionale: si nasconde scorrendo verso il basso e ricompare scorrendo verso l'alto. - **Mobile 320–430 px:** la compattazione è più leggera (da 64 a 52 px) per non perdere bersagli; niente nascondimento se c'è già una barra in basso.",
+    "stiliAdatti": [
+      "editoriale",
+      "minimal-tech",
+      "liquid-glass"
+    ],
+    "microInterazioni": [
+      "Barra che si riduce allo scorrimento",
+      "Titolo grande che si riduce",
+      "Ombra sottile al posto del bordo"
+    ],
+    "cosaEvitare": "header che cambia altezza facendo saltare il contenuto sotto (layout shift): usare `position: sticky` e compensare; compattazione che scatta avanti e indietro vicino alla soglia; animare `height` su elementi grandi; nascondere la CTA quando si compatta. ---",
+    "campiDati": [
+      {
+        "slot": "brand",
+        "label": "Nome brand / attività",
+        "placeholder": "Studio Lumen"
+      },
+      {
+        "slot": "headline",
+        "label": "Titolo principale",
+        "placeholder": "Pagina lunga di prova"
+      },
+      {
+        "slot": "subhead",
+        "label": "Sottotitolo / introduzione",
+        "placeholder": "Scorri per vedere l'header compattarsi."
+      },
+      {
+        "slot": "cta",
+        "label": "Testo bottone principale (CTA)",
+        "placeholder": "Preventivo"
+      }
+    ],
+    "files": {
+      "html": "sezioni/nav-header-compatto.html",
+      "css": "sezioni/nav-header-compatto.css",
+      "js": "sezioni/nav-header-compatto.js"
+    }
+  }
+]

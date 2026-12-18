@@ -1,0 +1,10 @@
+.bento__grid { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space); }
+.bento__item { display: grid; gap: .5rem; align-content: start; box-shadow: var(--shadow); border-color: transparent; }
+.bento__item h3 { font-size: 1.15rem; margin: 0; }
+.bento__item p { margin: 0; color: var(--muted); }
+.bento__item--main h3 { font-size: var(--step-2); }
+@media (min-width: 40rem) { .bento__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 60rem) {
+  .bento__grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(9rem, auto); }
+  .bento__item--main { grid-column: span 2; grid-row: span 2; }
+}
